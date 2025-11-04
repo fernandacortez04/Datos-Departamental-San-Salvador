@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subir Nueva Convocatoria/Actividad</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f9; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; }
+        .form-container { background-color: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); width: 100%; max-width: 600px; }
+        .form-header { background-color: #e6e6ff; padding: 15px; border-radius: 5px; margin-bottom: 25px; border-left: 5px solid #004d99; }
+        .form-header h2 { color: #004d99; margin: 0; font-size: 1.6em; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: bold; color: #333; }
+        .form-group input[type="text"],
+        .form-group input[type="datetime-local"],
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box; /* Incluye padding y borde en el ancho total */
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+        .form-group input[type="text"]:focus,
+        .form-group textarea:focus { border-color: #004d99; outline: none; box-shadow: 0 0 5px rgba(0, 77, 153, 0.3); }
+        .form-group textarea { resize: vertical; min-height: 150px; }
+        .submit-btn {
+            background-color: #ff6600;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.1em;
+            font-weight: bold;
+            width: 100%;
+            transition: background-color 0.3s;
+        }
+        .submit-btn:hover { background-color: #cc5200; }
+        .hint { font-size: 0.8em; color: #777; margin-top: 5px; }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <header class="form-header">
+            <h2>Subir Nueva Actividad o Convocatoria 🥳</h2>
+        </header>
+
+        <form action="procesar_subida.php" method="POST">
+            
+            <div class="form-group">
+                <label for="tipo_publicacion">Tipo de Publicación:</label>
+                <select id="tipo_publicacion" name="tipo_publicacion" required>
+                    <option value="">-- Seleccione un tipo --</option>
+                    <option value="Convocatoria">Convocatoria a Reunión</option>
+                    <option value="Actividad">Actividad Deportiva/Cultural</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="titulo">Título de la Convocatoria/Actividad:</label>
+                <input type="text" id="titulo" name="titulo" required placeholder="Ej: Reunión de Padres de Parvularia 2025" maxlength="255">
+            </div>
+
+            <div class="form-group">
+                <label for="fecha">Fecha y Hora:</label>
+                <input type="datetime-local" id="fecha" name="fecha" required>
+                <p class="hint">Define la fecha y hora exacta del evento.</p>
+            </div>
+            
+            <div class="form-group">
+                <label for="lugar">Lugar/Enlace (Online):</label>
+                <input type="text" id="lugar" name="lugar" required placeholder="Ej: Salón de Usos Múltiples o Enlace de Google Meet">
+            </div>
+
+            <div class="form-group">
+                <label for="centro_educativo">Centro Educativo Emisor:</label>
+                <input type="text" id="centro_educativo" name="centro_educativo" required placeholder="Ej: C.E. San Martín">
+                <p class="hint">Nombre completo de la institución que convoca.</p>
+            </div>
+
+            <div class="form-group">
+                <label for="descripcion">Detalle y Agenda:</label>
+                <textarea id="descripcion" name="descripcion" required placeholder="Ingrese la descripción detallada, agenda del día o instrucciones."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                ✅ Publicar Convocatoria
+            </button>
+        </form>
+    </div>
+</body>
+</html>

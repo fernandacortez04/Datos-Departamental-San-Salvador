@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error en el Procesamiento</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            text-align: center; 
+            padding: 50px; 
+            background-color: #ffebeb; 
+            color: #333;
+        }
+        .container { 
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: white; 
+            padding: 30px; 
+            border-radius: 8px; 
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+            border-left: 5px solid #F44336; 
+        }
+        h1 { 
+            color: #F44336; 
+            font-size: 1.8em;
+        }
+        p {
+            font-size: 1.1em;
+            margin-bottom: 25px;
+        }
+        a {
+            color: #004d99;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>❌ Error al Enviar Solicitud</h1>
+        <p>Lo sentimos, ha ocurrido un error grave al intentar registrar su solicitud.</p>
+        <p>Esto puede ser debido a:</p>
+        <ul>
+            <li>Campos incompletos (el formulario fue enviado vacío).</li>
+            <li>Un fallo de conexión o inserción en la base de datos.</li>
+        </ul>
+        <p style="font-style: italic; font-size: 0.9em;">Por favor, revise la información e intente de nuevo. Si el problema persiste, contacte a soporte técnico.</p>
+        <a href="servicios.php">Volver al Formulario</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centros Educativos de Texacuango</title>
+     <style>
+        /* --- ESTILOS VISUALES PARA PANTALLA --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #e9ecef;
+            color: #343a40;
+        }
+        h1 {
+            color: #1e88e5;
+            text-align: center;
+            border-bottom: 4px solid #1e88e5;
+            padding-bottom: 12px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #d84315;
+            border-bottom: 2px solid #d84315;
+            margin-top: 40px;
+            padding-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #ffffff;
+        }
+        th, td {
+            border: 1px solid #dee2e6;
+            padding: 10px; /* Reducido un poco para impresión */
+            text-align: left;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        tr:hover {
+            background-color: #e9ecef;
+        }
+        .data-n-d {
+            color: #888;
+            font-style: italic;
+        }
+        
+        /* Estilo para el botón de Imprimir */
+        #print-button {
+            display: block;
+            margin: 20px auto;
+            background-color: #28a745; /* Verde */
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+        #print-button:hover {
+            background-color: #1e7e34;
+        }
+
+        /* --- ESTILOS ESPECÍFICOS PARA IMPRESIÓN (CSS Media Query) --- */
+        @media print {
+            /* Oculta el botón de imprimir cuando se imprime */
+            #print-button {
+                display: none;
+            }
+            /* Quita sombras y colores de fondo para ahorrar tinta */
+            body {
+                background-color: white !important;
+                margin: 0;
+            }
+            table {
+                box-shadow: none;
+            }
+            th {
+                background-color: #ccc !important; /* Gris simple para las cabeceras */
+                color: black !important;
+                -webkit-print-color-adjust: exact; /* Fuerza la impresión de colores si es necesario */
+                print-color-adjust: exact;
+            }
+            tr:nth-child(even) {
+                background-color: #eee !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+ <h1>🏫 Clasificación de Instituciones Educativas (Parvularia y Básica)</h1>
+
+    <h2>I. Instituciones de Educación Parvularia</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+                <th>Maestro(a)</th>
+                <th>Teléfono del Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>E.E PARVULARIA DE SANTIAGO TEXACUANGO</td>
+                <td>11684</td>
+                <td class="data-n-d">N/A</td>
+                <td>7038 3189</td>
+                <td>2218 5108</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <h2>II. Centros Escolares (C.E.), Complejos Educativos (C.D.) y Caseríos</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+                <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>CENTRO ESCOLAR CAMILO CAMPOS</td>
+                <td>11602</td>
+                <td>Amado Xilrio Marroquín Ramírez (E)</td>
+                <td>7840 1802</td>
+                <td>2218 5311</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR JOSÉ MARIANO CALDERÓN</td>
+                <td>11683</td>
+                <td>Vicente Alfredo Morales Ayala (E)</td>
+                <td>7741 1539</td>
+                <td>2218 5737</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN EL MORRO</td>
+                <td>11685</td>
+                <td class="data-n-d">N/A</td>
+                <td>7829 8195</td>
+                <td>2100 1373</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN LA CUCHILLA</td>
+                <td>11687</td>
+                <td class="data-n-d">N/A</td>
+                <td>7769 1223</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>CE CAS STA MA LA ESPERANZA, CANTÓN ASINIO</td>
+                <td>70067</td>
+                <td class="data-n-d">N/A</td>
+                <td>7393 4064</td>
+                <td>7399 5675</td>
+            </tr>
+            <tr>
+                <td>CE CASERIO SANTA ISABEL CANTÓN ASINIO</td>
+                <td>70068</td>
+                <td class="data-n-d">N/A</td>
+                <td>7628 0402</td>
+                <td>2101 0383</td>
+            </tr>
+            <tr>
+                <td>CE CASERIO EL SAUCE CANTÓN EL MORRO</td>
+                <td>70069</td>
+                <td class="data-n-d">N/A</td>
+                <td>7127 8665</td>
+                <td>2534 0233</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN JOYA GRANDE</td>
+                <td>70070</td>
+                <td class="data-n-d">N/A</td>
+                <td>7897 0560</td>
+                <td>2564 3645</td>
+            </tr>
+            <tr>
+                <td>CE CASERIO LOS PLANES, C. JOYA GRANDE</td>
+                <td>70071</td>
+                <td class="data-n-d">N/A</td>
+                <td>7004 0330</td>
+                <td>2101 4033</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN SHALTIPA</td>
+                <td>70073</td>
+                <td class="data-n-d">N/A</td>
+                <td>6200 5086</td>
+                <td>7129 9914</td>
+            </tr>
+            <tr>
+                <td>CE CASERIO LA MASA CANTÓN LA CUCHILLA</td>
+                <td>70074</td>
+                <td class="data-n-d">N/A</td>
+                <td>7425 7057</td>
+                <td>2522 0191</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CATÓLICO SAN MATEO APÓSTOL</td>
+                <td>88064</td>
+                <td>Mario Roberto Hernández (SUPLENTE)</td>
+                <td>7859 0077</td>
+                <td>2218 5541</td>
+            </tr>
+        </tbody>
+    </table>
+ <button id="print-button" onclick="window.print()">🖨️ Imprimir Listado</button>
+
+</body>
+</html>

@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centros Educativos de Apopa</title>
+     <style>
+        /* --- ESTILOS VISUALES PARA PANTALLA --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #e9ecef;
+            color: #343a40;
+        }
+        h1 {
+            color: #1e88e5;
+            text-align: center;
+            border-bottom: 4px solid #1e88e5;
+            padding-bottom: 12px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #d84315;
+            border-bottom: 2px solid #d84315;
+            margin-top: 40px;
+            padding-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #ffffff;
+        }
+        th, td {
+            border: 1px solid #dee2e6;
+            padding: 10px; /* Reducido un poco para impresión */
+            text-align: left;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        tr:hover {
+            background-color: #e9ecef;
+        }
+        .data-n-d {
+            color: #888;
+            font-style: italic;
+        }
+        
+        /* Estilo para el botón de Imprimir */
+        #print-button {
+            display: block;
+            margin: 20px auto;
+            background-color: #28a745; /* Verde */
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+        #print-button:hover {
+            background-color: #1e7e34;
+        }
+
+        /* --- ESTILOS ESPECÍFICOS PARA IMPRESIÓN (CSS Media Query) --- */
+        @media print {
+            /* Oculta el botón de imprimir cuando se imprime */
+            #print-button {
+                display: none;
+            }
+            /* Quita sombras y colores de fondo para ahorrar tinta */
+            body {
+                background-color: white !important;
+                margin: 0;
+            }
+            table {
+                box-shadow: none;
+            }
+            th {
+                background-color: #ccc !important; /* Gris simple para las cabeceras */
+                color: black !important;
+                -webkit-print-color-adjust: exact; /* Fuerza la impresión de colores si es necesario */
+                print-color-adjust: exact;
+            }
+            tr:nth-child(even) {
+                background-color: #eee !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🏫 Clasificación de Instituciones Educativas (Parvularia y Básica)</h1>
+    
+    
+    <h2>I. Escuelas de Educación Parvularia (EE.PP.)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+                 <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>E.E. PARVULARIA URB. SAN SEBASTIÁN</td>
+                <td>33948</td>
+                <td class="data-n-d">N/A</td>
+                <td class="data-n-d">N/A</td>
+                <td>45263</td>
+            </tr>
+            <tr>
+                <td>E.E. PARV. COLONIA JARDINES DEL NORTE</td>
+                <td>33998</td>
+                <td class="data-n-d">N/A</td>
+                <td>45288</td>
+                <td>56608</td>
+            </tr>
+            <tr>
+                <td>E.E. PARV INFANTIL</td>
+                <td>14701</td>
+                <td class="data-n-d">N/A</td>
+                <td>7805 1017</td>
+                <td>2279 6681</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>II. Centros y Complejos Educativos (C.E./C.E.D.)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+              <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>C.E. URB. SANTA TERESA DE LAS FLORES</td>
+                <td>33947</td>
+                <td class="data-n-d">N/A</td>
+                <td>40480</td>
+                <td>56611</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR SAN SEBASTIÁN</td>
+                <td>33949</td>
+                <td class="data-n-d">N/A</td>
+                <td>45262</td>
+                <td>56577</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO COL. LOS NARANJOS</td>
+                <td>33950</td>
+                <td class="data-n-d">N/A</td>
+                <td>45263</td>
+                <td>56578</td>
+            </tr>
+            <tr>
+                <td>C.E. PROF. JUAN ALEXANDER BURGOS FUENTES</td>
+                <td>33953</td>
+                <td class="data-n-d">N/A</td>
+                <td>45264</td>
+                <td>56579</td>
+            </tr>
+            <tr>
+                <td>ESCUELA DE EDUCACIÓN PARVULARIA POPOTLÁN</td>
+                <td>33954</td>
+                <td class="data-n-d">N/A</td>
+                <td>45273</td>
+                <td>56590</td>
+            </tr>
+            <tr>
+                <td>C.E. PROFESOR ROMERO HUMBERTO GONZÁLEZ</td>
+                <td>33957</td>
+                <td class="data-n-d">N/A</td>
+                <td>45274</td>
+                <td>56591</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CASERÍO EL GUAYCUME</td>
+                <td>33961</td>
+                <td class="data-n-d">N/A</td>
+                <td>45278</td>
+                <td>56597</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CORONEL FRANCISCO LINARES</td>
+                <td>33981</td>
+                <td class="data-n-d">N/A</td>
+                <td>45305</td>
+                <td>56629</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR COLONIA LAS CAÑAS</td>
+                <td>33988</td>
+                <td class="data-n-d">N/A</td>
+                <td>45314</td>
+                <td>56640</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR DE POPOTLÁN</td>
+                <td>34004</td>
+                <td class="data-n-d">N/A</td>
+                <td>45335</td>
+                <td>56666</td>
+            </tr>
+            <tr>
+                <td>C.E. ASENTAMIENTO DE LA COLONIA POPOTLÁN</td>
+                <td>34005</td>
+                <td class="data-n-d">N/A</td>
+                <td>45336</td>
+                <td>56667</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR VICENTE ACOSTA</td>
+                <td>34006</td>
+                <td class="data-n-d">N/A</td>
+                <td>45337</td>
+                <td>56668</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR BENJAMÍN BLOOM</td>
+                <td>34007</td>
+                <td class="data-n-d">N/A</td>
+                <td>45338</td>
+                <td>56669</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN GUADALUPE</td>
+                <td>34020</td>
+                <td class="data-n-d">N/A</td>
+                <td>45355</td>
+                <td>56690</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN NICOLÁS</td>
+                <td>34021</td>
+                <td class="data-n-d">N/A</td>
+                <td>45356</td>
+                <td>56691</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR VALLE VERDE</td>
+                <td>44411</td>
+                <td class="data-n-d">N/A</td>
+                <td>59209</td>
+                <td>74807</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CASERÍO EL OLIMPO</td>
+                <td>180801</td>
+                <td class="data-n-d">N/A</td>
+                <td>241062</td>
+                <td>30323</td>
+            </tr>
+            <tr>
+                <td>C.E. COMUNIDAD MARÍA ANTONIETA C., SAN NICOLÁS</td>
+                <td>180814</td>
+                <td class="data-n-d">N/A</td>
+                <td>241079</td>
+                <td>301344</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR LOTIFICACIÓN SAN NICOLÁS</td>
+                <td>209984</td>
+                <td class="data-n-d">N/A</td>
+                <td>279972</td>
+                <td>349891</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN LAS DELICIAS</td>
+                <td>259143</td>
+                <td class="data-n-d">N/A</td>
+                <td>352078</td>
+                <td>431960</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO CATÓLICO SANTA CATALINA</td>
+                <td>264064</td>
+                <td class="data-n-d">N/A</td>
+                <td>352078</td>
+                <td>440092</td>
+            </tr>
+            <tr>
+                <td>COLEGIO CATÓLICO PDRE. JOSÉ MARÍA VILASECA</td>
+                <td>264254</td>
+                <td class="data-n-d">N/A</td>
+                <td>352351</td>
+                <td>440408</td>
+            </tr>
+            <tr>
+                <td>INSTITUTO JOSÉ CANIURA</td>
+                <td>40538</td>
+                <td class="data-n-d">N/A</td>
+                <td>81053</td>
+                <td>101309</td>
+            </tr>
+            <tr>
+                <td>COLEGIO SANTA CRUZ</td>
+                <td>40519</td>
+                <td class="data-n-d">N/A</td>
+                <td>81053</td>
+                <td>101310</td>
+            </tr>
+            <tr>
+                <td>LICEO HILDEBRANDO JUÁREZ</td>
+                <td>40546</td>
+                <td class="data-n-d">N/A</td>
+                <td>81066</td>
+                <td>101326</td>
+            </tr>
+            <tr>
+                <td>COLEGIO SEÑORA DEL PERPETUO SOCORRO </td>
+                <td>40563</td>
+                <td class="data-n-d">N/A</td>
+                <td>81099</td>
+                <td>101387</td>
+            </tr>
+            <tr>
+                <td>LICEO CRISTO RDO JUAN BUENO DE LA COL SAN ANTONIO </td>
+                <td>40572</td>
+                <td class="data-n-d">N/A</td>
+                <td>81116</td>
+                <td>101398</td>
+            </tr>
+            <tr>
+                <td>LICEO JORGE ALBERTO MARTÍNEZ AVILAR</td>
+                <td>40583</td>
+                <td class="data-n-d">N/A</td>
+                <td>81117</td>
+                <td>101414</td>
+            </tr>
+            <tr>
+                <td>COLEGIO REVERENDO SANTIAGO MAGAÑA</td>
+                <td>40584</td>
+                <td class="data-n-d">N/A</td>
+                <td>81138</td>
+                <td>101415</td>
+            </tr>
+            <tr>
+                <td>COLEGIO LUTERANO CABANITAS</td>
+                <td>40587</td>
+                <td class="data-n-d">N/A</td>
+                <td>81143</td>
+                <td>101421</td>
+            </tr>
+            <tr>
+                <td>LICEO CRISTIANO MANUEL ANTONIO VILLALOBOS</td>
+                <td>41634</td>
+                <td class="data-n-d">N/A</td>
+                <td>82236</td>
+                <td>10497</td>
+            </tr>
+            <tr>
+                <td>COLEGIO CORONEL FRANCISCO LINARES</td>
+                <td>42099</td>
+                <td class="data-n-d">N/A</td>
+                <td>84105</td>
+                <td>105198</td>
+            </tr>
+            <tr>
+                <td>COLEGIO MISIÓN BAUTISTA INTERNACIONAL</td>
+                <td>42640</td>
+                <td class="data-n-d">N/A</td>
+                <td>85246</td>
+                <td>106570</td>
+            </tr>
+            <tr>
+                <td>COLEGIO LA SAGRADA FAMILIA DE NAZARETH</td>
+                <td>42705</td>
+                <td class="data-n-d">N/A</td>
+                <td>85265</td>
+                <td>106749</td>
+            </tr>
+            <tr>
+                <td>COLEGIO LEWIS M. TERMAN</td>
+                <td>43070</td>
+                <td>(N/A)</td>
+                <td>86104</td>
+                <td>107621</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR EL SALVADOR</td>
+                <td>10065</td>
+                <td>Esteban Bermudez de Mejía</td>
+                <td>7741 3495</td>
+                <td>2203 9308</td>
+            </tr>
+            <tr>
+                <td>INSTITUTO NACIONAL DE LA COLONIA EL ERMITA</td>
+                <td>11321</td>
+                <td>(N/A)</td>
+                <td>7011 7794</td>
+                <td>20383240</td>
+            </tr>
+            <tr>
+                <td>COLEGIO PROFEDA ÁNGELES DE JESÚS PÉREZ DE ROMERO</td>
+                <td>11323</td>
+                <td>Richard Marlon Peña Rodríguez</td>
+                <td>7862 6738</td>
+                <td>2216 1579</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR VALLE DEL SOL</td>
+                <td>11327</td>
+                <td>Evelyn Yaneth Amaya Fabian</td>
+                <td>7961 9594</td>
+                <td>2203 8558</td>
+            </tr>
+        
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN EL ÁNGEL</td>
+                <td>11331</td>
+                <td>Edwin Edgardo Fuentes Espinoza</td>
+                <td>7938 1152</td>
+                <td>2254 9643</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN JOYA GRANDE</td>
+                <td>11332</td>
+                <td>(N/A)</td>
+                <td>7745 8547</td>
+                <td>2216 8644</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR SAN MARTÍN DE PORRES</td>
+                <td>11334</td>
+                <td>(N/A)</td>
+                <td class="data-n-d">N/A</td>
+                <td>2217 0051</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR NACIONAL DE APOPA</td>
+                <td>11337</td>
+                <td>karina isella henriquez de alarcon</td>
+                <td>7606 6676</td>
+                <td>2214 9366</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR REPÚBLICA DE CHILE</td>
+                <td>11338</td>
+                <td>inela elizabeth rauda ramirez</td>
+                <td>6420 5986</td>
+                <td>2216 8641</td>
+            </tr>
+            <tr>
+                <td>C.E.D. INGENIERO JOSÉ NAPOLEÓN DUARTE</td>
+                <td>11340</td>
+                <td>leonel zapata chavarría</td>
+                <td>7885 7159</td>
+                <td>2216 5720</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR COLONIA SANTA LUCÍA</td>
+                <td>11344</td>
+                <td>(N/A)</td>
+                <td>7124 2900</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>C.E. PARV. PROFESORA BERTA ARILINA MOLINA</td>
+                <td>11345</td>
+                <td>marcos fredy mira garcia</td>
+                <td>6104 5006</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN TRES CEIBAS</td>
+                <td>11348</td>
+                <td>(N/A)</td>
+                <td>7582 5842</td>
+                <td>2294 4041</td>
+            </tr>
+            <tr>
+                <td>C.E.D. INGENIERO GUILLERMO BORJA NATHAN</td>
+                <td>11349</td>
+                <td>William Ernesto Lobato Reyes</td>
+                <td>7877 9409</td>
+                <td>2216 6390</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR LA PONDEROSA</td>
+                <td>13671</td>
+                <td>Claudia Nathaly Vargas Alfaro</td>
+                <td>7858 8118</td>
+                <td>2300 6681</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR TRES CEIBAS ARRIBA</td>
+                <td>70008</td>
+                <td>Claudia Veronica Martinez</td>
+                <td>7924 6063</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CASERÍO SUCHINANGUITO</td>
+                <td>70039</td>
+                <td>(N/A)</td>
+                <td>6180 5810</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>C.E. CASERÍO LA JUNTA CANTÓN JOYA GALANA</td>
+                <td>70098</td>
+                <td>(N/A)</td>
+                <td>7854 7420</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>C.E. LOTIFICACIÓN SANTA CATALINA No. 1</td>
+                <td>86393</td>
+                <td>Denis Alexander Carpio</td>
+                <td>7119 5585</td>
+                <td>23284504</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CASERÍO PELUCONES</td>
+                <td>86394</td>
+                <td>Carlos Humberto Cruz</td>
+                <td>7622 3830</td>
+                <td>2294 1608</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN SUCHINANGO</td>
+                <td>86396</td>
+                <td class="data-n-d">N/A</td>
+                <td>7812 7309</td>
+                <td>2294 1084</td>
+            </tr>
+            <tr>
+                <td>COLEGIO ALEJANDRO COTTO (Privado)</td>
+                <td>20285</td>
+                <td class="data-n-d">N/A</td>
+                <td>7766 7895</td>
+                <td>2214 4539</td>
+            </tr>
+            <tr>
+                <td>COLEGIO SAN JERÓNIMO (Privado)</td>
+                <td>20286</td>
+                <td class="data-n-d">N/A</td>
+                <td>7152 0022</td>
+                <td>2290 1542</td>
+            </tr>
+            <tr>
+                <td>COLEGIO MARÍA MAGADALENA (Privado)</td>
+                <td>20291</td>
+                <td class="data-n-d">N/A</td>
+                <td>7666 6273</td>
+                <td>2214 8246</td>
+            </tr>
+            <tr>
+                <td>COLEGIO EVALINE DE PALOMO (Privado)</td>
+                <td>20292</td>
+                <td class="data-n-d">N/A</td>
+                <td>7664 6596</td>
+                <td>2214 7013</td>
+            </tr>
+            <tr>
+                <td>COLEGIO GEORGE VANCOUVER (Privado)</td>
+                <td>20296</td>
+                <td class="data-n-d">N/A</td>
+                <td>6129 7952</td>
+                <td>2216 5205</td>
+            </tr>
+            <tr>
+                <td>COLEGIO ROMÁN MAYORGA RIVAS (Privado)</td>
+                <td>20304</td>
+                <td class="data-n-d">N/A</td>
+                <td>7859 7001</td>
+                <td>2216 0644</td>
+            </tr>
+            <tr>
+                <td>COLEGIO CRISTIANO MANANTIAL (Privado)</td>
+                <td>20312</td>
+                <td class="data-n-d">N/A</td>
+                <td>7478 1668</td>
+                <td>2219 8839</td>
+            </tr>
+            <tr>
+                <td>COLEGIO CARLOS FENNEY (Privado)</td>
+                <td>21083</td>
+                <td class="data-n-d">N/A</td>
+                <td>6162 5619</td>
+                <td>2216 0878</td>
+            </tr>
+            <tr>
+                <td>COLEGIO CARLOS PELLICER (Privado)</td>
+                <td>21283</td>
+                <td class="data-n-d">N/A</td>
+                <td>7741 9664</td>
+                <td>2214 8483</td>
+            </tr>
+            <tr>
+                <td>COLEGIO ALEJO CARPENTIER (Privado)</td>
+                <td>21334</td>
+                <td class="data-n-d">N/A</td>
+                <td>7308 6446</td>
+                <td>2214 6779</td>
+            </tr>
+            <tr>
+                <td>COLEGIO JOHN DEWEY (Privado)</td>
+                <td>21353</td>
+                <td class="data-n-d">N/A</td>
+                <td>7742 1958</td>
+                <td>2216 5490</td>
+            </tr>
+            <tr>
+                <td>LICEO ABRAHAM LINCOLN (Privado)</td>
+                <td>10607</td>
+                <td class="data-n-d">N/A</td>
+                <td>6107 9891</td>
+                <td>2294 6399</td>
+            </tr>
+            <tr>
+                <td>COLEGIO DAVID DE AUSUBEL (Privado)</td>
+                <td>10665</td>
+                <td class="data-n-d">N/A</td>
+                <td>7221 3929</td>
+                <td>2103 7410</td>
+            </tr>
+            <tr>
+                <td>COLEGIO NUESTRA SEÑORA DE LA PAZ (Privado)</td>
+                <td>10669</td>
+                <td class="data-n-d">N/A</td>
+                <td>7672 3843</td>
+                <td>2294 6323</td>
+            </tr>
+            <tr>
+                <td>LICEO JOSÉ MARIA PERALTA LAGOS (Privado)</td>
+                <td>10738</td>
+                <td class="data-n-d">N/A</td>
+                <td>7932 7939</td>
+                <td>2294 7780</td>
+            </tr>
+            <tr>
+                <td>COLEGIO EUCARÍSTICO MERCEDARIO (Privado)</td>
+                <td>10741</td>
+                <td class="data-n-d">N/A</td>
+                <td>7985 0791</td>
+                <td>2294 6757</td>
+            </tr>
+            <tr>
+                <td>COLEGIO MONSEÑOR ROMERO (Privado)</td>
+                <td>10743</td>
+                <td class="data-n-d">N/A</td>
+                <td>7661 5595</td>
+                <td>2294 8048</td>
+            </tr>
+            <tr>
+                <td>COLEGIO SAN JOSÉ DE LA MONTAÑA (Privado)</td>
+                <td>11342</td>
+                <td class="data-n-d">N/A</td>
+                <td>7731 2348</td>
+                <td>2294 5356</td>
+            </tr>
+            <tr>
+                <td>LICEO CRISTIANO MANUEL ALONSO REYES BENITEZ (Privado)</td>
+                <td>10777</td>
+                <td class="data-n-d">N/A</td>
+                <td>7863 4467</td>
+                <td>2294 6784</td>
+            </tr>
+            <tr>
+                <td>COLEGIO MIXTO SAN AGUSTÍN DE CANTERBURY (Privado)</td>
+                <td>10887</td>
+                <td class="data-n-d">N/A</td>
+                <td class="data-n-d">N/A</td>
+                <td>2293 8362</td>
+            </tr>
+        </tbody>
+    </table>
+ <button id="print-button" onclick="window.print()">🖨️ Imprimir Listado</button>
+
+
+</body>
+</html>

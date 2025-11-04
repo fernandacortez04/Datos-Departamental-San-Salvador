@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centros Educativos de Aguilares</title>
+  <style>
+        /* --- ESTILOS VISUALES PARA PANTALLA --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #e9ecef;
+            color: #343a40;
+        }
+        h1 {
+            color: #1e88e5;
+            text-align: center;
+            border-bottom: 4px solid #1e88e5;
+            padding-bottom: 12px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #d84315;
+            border-bottom: 2px solid #d84315;
+            margin-top: 40px;
+            padding-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #ffffff;
+        }
+        th, td {
+            border: 1px solid #dee2e6;
+            padding: 10px; /* Reducido un poco para impresión */
+            text-align: left;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        tr:hover {
+            background-color: #e9ecef;
+        }
+        .data-n-d {
+            color: #888;
+            font-style: italic;
+        }
+        
+        /* Estilo para el botón de Imprimir */
+        #print-button {
+            display: block;
+            margin: 20px auto;
+            background-color: #28a745; /* Verde */
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+        #print-button:hover {
+            background-color: #1e7e34;
+        }
+
+        /* --- ESTILOS ESPECÍFICOS PARA IMPRESIÓN (CSS Media Query) --- */
+        @media print {
+            /* Oculta el botón de imprimir cuando se imprime */
+            #print-button {
+                display: none;
+            }
+            /* Quita sombras y colores de fondo para ahorrar tinta */
+            body {
+                background-color: white !important;
+                margin: 0;
+            }
+            table {
+                box-shadow: none;
+            }
+            th {
+                background-color: #ccc !important; /* Gris simple para las cabeceras */
+                color: black !important;
+                -webkit-print-color-adjust: exact; /* Fuerza la impresión de colores si es necesario */
+                print-color-adjust: exact;
+            }
+            tr:nth-child(even) {
+                background-color: #eee !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🏫 Clasificación de Instituciones Educativas (Parvularia y Básica)</h1>
+    <h2>I. Escuelas de Educación Parvularia (EE.PP.)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+                <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>E.E. PARVULARIA DE AGUILARES</td>
+                <td>11309</td>
+                <td class="data-n-d">N/A</td>
+                <td>7745 6060</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>II. Centros y Complejos Educativos (C.E./C.E.D.)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+                 <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>CENTRO ESCOLAR ROQUE DALTON</td>
+                <td>11306</td>
+                <td>JUAN RENÉ Velasco Ventura (E)</td>
+                <td>7401 3553</td>
+                <td>2523 6527</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR MODESTO BARRIOS</td>
+                <td>11308</td>
+                <td>JESÚS AURELIO Cotto (E)</td>
+                <td>7801 1591</td>
+                <td>2564 1757</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN LAS TUNAS</td>
+                <td>11310</td>
+                <td>Marvyn Alexander Martinez Martinez</td>
+                <td>6144 3878</td>
+                <td>6001 7351</td>
+            </tr>
+            <tr>
+                <td>C.E. PROFA. MARÍA TERESA GUZMÁN</td>
+                <td>11312</td>
+                <td>Santos Andrés Castro Guerrero (E)</td>
+                <td>7883 9483</td>
+                <td>7754 3034</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN PIÑALITOS</td>
+                <td>11313</td>
+                <td class="data-n-d">N/A</td>
+                <td>7641 0861</td>
+                <td>7686 3394</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR URBANIZACIÓN CELSA P. PALACIOS</td>
+                <td>11314</td>
+                <td>Fabio Antonio Morales Flores (E)</td>
+                <td>7015 9955</td>
+                <td>7404 7423</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CASERÍO SUHUATÁN</td>
+                <td>70002</td>
+                <td class="data-n-d">N/A</td>
+                <td>7207 0024</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR LAS PAMPAS</td>
+                <td>70003</td>
+                <td class="data-n-d">N/A</td>
+                <td>7894 9129</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>C.E. CASERÍO HACIENDA BOLÍVAR LAS TUNAS</td>
+                <td>70004</td>
+                <td class="data-n-d">N/A</td>
+                <td>7260 4038</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>C.E. CASERÍO LA SÁBANA CANTÓN PISHAPA</td>
+                <td>86383</td>
+                <td>Jorge Vladimir Carranza Flores (E)</td>
+                <td>7808 7793</td>
+                <td>7799 1795</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO CANTÓN LOS MANGOS</td>
+                <td>70001</td>
+                <td class="data-n-d">N/A</td>
+                <td>7511 6638</td>
+                <td>2510 7717</td>
+            </tr>
+            <tr>
+                <td>C.E.D. CATÓLICO PADRE R UTILIO GRANDE</td>
+                <td>88141</td>
+                <td>Claudia Jazmín Aguilar Durán (E)</td>
+                <td>7629 4568</td>
+                <td>7887 0838</td>
+            </tr>
+        </tbody>
+    </table>
+ <button id="print-button" onclick="window.print()">🖨️ Imprimir Listado</button>
+
+</body>
+</html>

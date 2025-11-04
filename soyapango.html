@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centros Educativos de Soyapango</title>
+     <style>
+        /* --- ESTILOS VISUALES PARA PANTALLA --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #e9ecef;
+            color: #343a40;
+        }
+        h1 {
+            color: #1e88e5;
+            text-align: center;
+            border-bottom: 4px solid #1e88e5;
+            padding-bottom: 12px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #d84315;
+            border-bottom: 2px solid #d84315;
+            margin-top: 40px;
+            padding-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #ffffff;
+        }
+        th, td {
+            border: 1px solid #dee2e6;
+            padding: 10px; /* Reducido un poco para impresión */
+            text-align: left;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        tr:hover {
+            background-color: #e9ecef;
+        }
+        .data-n-d {
+            color: #888;
+            font-style: italic;
+        }
+        
+        /* Estilo para el botón de Imprimir */
+        #print-button {
+            display: block;
+            margin: 20px auto;
+            background-color: #28a745; /* Verde */
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+        #print-button:hover {
+            background-color: #1e7e34;
+        }
+
+        /* --- ESTILOS ESPECÍFICOS PARA IMPRESIÓN (CSS Media Query) --- */
+        @media print {
+            /* Oculta el botón de imprimir cuando se imprime */
+            #print-button {
+                display: none;
+            }
+            /* Quita sombras y colores de fondo para ahorrar tinta */
+            body {
+                background-color: white !important;
+                margin: 0;
+            }
+            table {
+                box-shadow: none;
+            }
+            th {
+                background-color: #ccc !important; /* Gris simple para las cabeceras */
+                color: black !important;
+                -webkit-print-color-adjust: exact; /* Fuerza la impresión de colores si es necesario */
+                print-color-adjust: exact;
+            }
+            tr:nth-child(even) {
+                background-color: #eee !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🏫 Clasificación de Instituciones Educativas (Parvularia y Básica)</h1>
+    
+    <h2>I. Escuelas de Educación Parvularia (EE.PP.)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+                <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>E.E. PARVULARIA DE AMATEPEC</td>
+                <td>11690</td>
+                <td>María Elizabeth Quintanilla</td>
+                <td>7613 6586</td>
+                <td>2277 5686</td>
+            </tr>
+            <tr>
+                <td>ESCUELA DE PARVULARIA JARDÍN DE NIÑOS 22 DE ABRIL</td>
+                <td>11096</td>
+                <td class="data-n-d">N/A</td>
+                <td>7663 3506</td>
+                <td>2502 8563</td>
+            </tr>
+            <tr>
+                <td>E.E. PARVULARIA URBANIZACIÓN LAS MARGARITAS</td>
+                <td>11738</td>
+                <td>Gloria Inés Sorto (E)</td>
+                <td>6198 0552</td>
+                <td>2291 3575</td>
+            </tr>
+            <tr>
+                <td>E.E. PARVULARIA COLONIA GUADALUPE</td>
+                <td>11757</td>
+                <td class="data-n-d">N/A</td>
+                <td>7390 4953</td>
+                <td>2212 5789</td>
+            </tr>
+            <tr>
+                <td>E.E. PARVULARIA VILLA MARIONA LAS BRISAS</td>
+                <td>11754</td>
+                <td>Julio Elizabeth Guardado</td>
+                <td>7724 5079</td>
+                <td>2293 4292</td>
+            </tr>
+            <tr>
+                <td>E.E. PARVULARIA LOS CASTILLOS</td>
+                <td>11755</td>
+                <td class="data-n-d">N/A</td>
+                <td>7613 6586</td>
+                <td>2277 5764</td>
+            </tr>
+            <tr>
+                <td>E.E. PARVULARIA CONSTITUCIÓN</td>
+                <td>11756</td>
+                <td>Juan Antonio Ramírez</td>
+                <td>7277 5389</td>
+                <td>2227 7643</td>
+            </tr>
+            <tr>
+                <td>E.E. DE EDUCACIÓN PARVULARIA DE SAN RAFAEL</td>
+                <td>11757</td>
+                <td class="data-n-d">N/A</td>
+                <td>7412 5066</td>
+                <td>2202 5371</td>
+            </tr>
+            <tr>
+                <td>E.E. DE EDUCACIÓN PARVULARIA COMANDANTE MONTERROSA</td>
+                <td>11762</td>
+                <td class="data-n-d">N/A</td>
+                <td>7729 3519</td>
+                <td>2511 8320</td>
+            </tr>
+            <tr>
+                <td>E.E. PARVULARIA DE MONTE CARMELO (Privado)</td>
+                <td>20078</td>
+                <td>Christian Antonio López Alvarado</td>
+                <td>7608 7673</td>
+                <td>2227 6803</td>
+            </tr>
+            <tr>
+                <td>ESCUELA DE EDUCACIÓN PARVULARIA AMATEPEC (Privado)</td>
+                <td>21514</td>
+                <td class="data-n-d">N/A</td>
+                <td>7319 0104</td>
+                <td>2293 0597</td>
+            </tr>
+            <tr>
+                <td>E.E. PARV. CATÓLICA STA. MARÍA MADRE DE AMÉRICA (Privado)</td>
+                <td>88151</td>
+                <td class="data-n-d">N/A</td>
+                <td>7652 7052</td>
+                <td>2502 8212</td>
+            </tr>
+            <tr>
+                <td>E.E. PARVULARIA CATÓLICA SAN ANTONIO</td>
+                <td>88046</td>
+                <td class="data-n-d">N/A</td>
+                <td>7073 6052</td>
+                <td>2252 8256</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>II. Centros y Complejos Educativos (C.E./C.E.D.)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+                <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>CENTRO ESCOLAR CIUDAD CREDISA</td>
+                <td>10067</td>
+                <td>Christian Josué Rodríguez Henríquez</td>
+                <td>6139 1168</td>
+                <td>2293 0274</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR LA CAMPANERA</td>
+                <td>11706</td>
+                <td class="data-n-d">N/A</td>
+                <td>7163 9035</td>
+                <td>2102 0575</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO DE PROGRESO</td>
+                <td>11703</td>
+                <td>Rolando Romero Osorio Cruz (FD)</td>
+                <td>7384 9335</td>
+                <td>2290 6217</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO MONTES DE SAN BARTOLO IV</td>
+                <td>11708</td>
+                <td>Z.Sandra Patricia Hernández Nieto (E)</td>
+                <td>7642 9053</td>
+                <td>2297 3080</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR REPARTO GUADALUPE</td>
+                <td>11707</td>
+                <td>Genny Paulette Rodríguez Cruz Verde</td>
+                <td>7733 1944</td>
+                <td>2277 7564</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR REPARTO SAN JOSÉ II</td>
+                <td>11714</td>
+                <td>Héctor David Alfaro</td>
+                <td>7617 5522</td>
+                <td>2520 2405</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR BOSQUES DEL RÍO</td>
+                <td>11718</td>
+                <td>Carlos Lorenzo Rodríguez</td>
+                <td>7980 7700</td>
+                <td>2293 9931</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR JARDINES DE MONTE BLANCO</td>
+                <td>11719</td>
+                <td>Saúl Enrique Nieto Gómez (FD)</td>
+                <td>7553 5718</td>
+                <td>2252 4292</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO LOS SANTOS</td>
+                <td>11721</td>
+                <td>Juan Gómez Lemos (E)</td>
+                <td>6178 3411</td>
+                <td>2259 8350</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR HÉROE NACIONAL</td>
+                <td>11722</td>
+                <td class="data-n-d">N/A</td>
+                <td>7596 6222</td>
+                <td>2277 0051</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR AMATEPEC</td>
+                <td>11730</td>
+                <td class="data-n-d">N/A</td>
+                <td>7113 4246</td>
+                <td>2277 9301</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR REINA DE DINAMARCA</td>
+                <td>11744</td>
+                <td>Alexis Abel Hernández García</td>
+                <td>7160 3177</td>
+                <td>2227 9858</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR GENERAL FRANCISCO MORAZÁN</td>
+                <td>11745</td>
+                <td>María Magdalena Guardado Barahona</td>
+                <td>7729 3519</td>
+                <td>2201 5424</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO COMANDANTE MONTERROSA</td>
+                <td>11762</td>
+                <td class="data-n-d">N/A</td>
+                <td>7729 3519</td>
+                <td>2511 8320</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO DOCTOR ORLANDO DE SOLA</td>
+                <td>11763</td>
+                <td class="data-n-d">N/A</td>
+                <td>7392 0004</td>
+                <td>2220 7474</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO DE LAS COLONIAS</td>
+                <td>11764</td>
+                <td class="data-n-d">N/A</td>
+                <td>7982 7208</td>
+                <td>2200 6812</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR REINO DE DINAMARCA</td>
+                <td>11744</td>
+                <td>Alexis Abel Hernández García</td>
+                <td>7160 3177</td>
+                <td>2227 9858</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO BUENA VISTA</td>
+                <td>11771</td>
+                <td>Sara Elizabeth Velásquez Hernández</td>
+                <td>7626 5070</td>
+                <td>2277 0005</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO SANTA EDUVIGES</td>
+                <td>14818</td>
+                <td class="data-n-d">Referente (E)</td>
+                <td>7743 3323</td>
+                <td>2293 3328</td>
+            </tr>
+            <tr>
+                <td>C.E. CASERÍO RÍO LAS CAÑAS</td>
+                <td>70085</td>
+                <td>Lázaro Osmán Sorto Castellanos (E)</td>
+                <td>7030 2504</td>
+                <td>2292 5306</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CATÓLICO SAN JUAN BOSCO</td>
+                <td>88070</td>
+                <td class="data-n-d">N/A</td>
+                <td>7851 6153</td>
+                <td>2251 5021</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO CATÓLICO EL CARMELO</td>
+                <td>88099</td>
+                <td>Cristian Wilfredo Hueso (E)</td>
+                <td>7760 7447</td>
+                <td>2290 1535</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CATÓLICO SANTA LUCÍA</td>
+                <td>88182</td>
+                <td class="data-n-d">N/A</td>
+                <td>7650 6770</td>
+                <td>2294 2064</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR GENERAL FRANCISCO MORAZÁN</td>
+                <td>11745</td>
+                <td>María Magdalena Guardado Barahona</td>
+                <td>7729 3519</td>
+                <td>2201 5424</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR 22 DE ABRIL</td>
+                <td>11728</td>
+                <td>Raúl Armando Martínez Colocho</td>
+                <td>7290 3205</td>
+                <td>2511 8307</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR ANTONIO JOSÉ CAÑAS</td>
+                <td>11732</td>
+                <td>Anna Alicia Barrera Navidad (E)</td>
+                <td>7752 4250</td>
+                <td>2277 9657</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR PROFESOR DANIEL CORDÓN SALGUERO</td>
+                <td>11736</td>
+                <td>David Ernesto Salmerón</td>
+                <td>7687 0958</td>
+                <td>2277 4342</td>
+            </tr>
+            <tr>
+                <td>CENTRO EDUCATIVO CONCORDIA (Privado)</td>
+                <td>20748</td>
+                <td class="data-n-d">N/A</td>
+                <td>7851 6153</td>
+                <td>2251 5021</td>
+            </tr>
+            <tr>
+                <td>CENTRO PEDAGÓGICO BETANIAS (Privado)</td>
+                <td>22013</td>
+                <td class="data-n-d">N/A</td>
+                <td>7894 4095</td>
+                <td>2293 2017</td>
+            </tr>
+            <tr>
+                <td>CENTRO EDUCATIVO MANO AMIGA SAN ANTONIO (Privado)</td>
+                <td>21350</td>
+                <td class="data-n-d">N/A</td>
+                <td>7393 3367</td>
+                <td>2293 3367</td>
+            </tr>
+            <tr>
+                <td>C.E. DE EDUCACIÓN ESPECIAL SRA DE LOS ÁNGELES (Privado)</td>
+                <td>20737</td>
+                <td class="data-n-d">N/A</td>
+                <td>7952 7568</td>
+                <td>2270 9901</td>
+            </tr>
+            <tr>
+                <td>C.E. JARDÍN DE NIÑOS LA LUZ (Privado)</td>
+                <td>21087</td>
+                <td class="data-n-d">N/A</td>
+                <td>7323 1184</td>
+                <td>2277 9681</td>
+            </tr>
+            <tr>
+                <td>CENTRO EDUCATIVO ADVENTISTA SOYAPANGO (Privado)</td>
+                <td>21519</td>
+                <td class="data-n-d">N/A</td>
+                <td>7853 4336</td>
+                <td>2277 3801</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO COLONIA VILLA ALEGRE</td>
+                <td>11712</td>
+                <td>Sergio Mauricio Pineda (E)</td>
+                <td>7327 0578</td>
+                <td>2292 5709</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR COLONIA DE COREA</td>
+                <td>11716</td>
+                <td>Z. Jaime Antonio Martínez (E)</td>
+                <td>7019 5557</td>
+                <td>2292 5057</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR VILLA CUARESMA</td>
+                <td>11717</td>
+                <td>Luis Miguel Canizales (E)</td>
+                <td>7687 0744</td>
+                <td>2277 0722</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO COLONIA LAS COLINAS</td>
+                <td>11724</td>
+                <td>Julia Elizabeth Gonzáles</td>
+                <td>7883 4905</td>
+                <td>2297 0005</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR LOS PINTORES</td>
+                <td>11725</td>
+                <td>Claudia Emilia Revilla</td>
+                <td>7806 2924</td>
+                <td>2297 3266</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR EL GUAJE</td>
+                <td>11729</td>
+                <td>José Antonio Ramírez</td>
+                <td>7277 8555</td>
+                <td>2293 5434</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR SAN RAFAEL</td>
+                <td>11731</td>
+                <td class="data-n-d">N/A</td>
+                <td>7690 9466</td>
+                <td>2294 0685</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR JARDINES DE SAN JOSÉ</td>
+                <td>11760</td>
+                <td class="data-n-d">N/A</td>
+                <td>7396 9022</td>
+                <td>2294 7764</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO SAN LUIS</td>
+                <td>11761</td>
+                <td class="data-n-d">N/A</td>
+                <td>7402 8408</td>
+                <td>2277 8887</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR RESIDENCIAL REGALO DE DIOS</td>
+                <td>70096</td>
+                <td class="data-n-d">N/A</td>
+                <td>7028 4407</td>
+                <td>2225 4191</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR JOSÉ MARTÍ</td>
+                <td>70097</td>
+                <td class="data-n-d">N/A</td>
+                <td>6156 2667</td>
+                <td>2290 1535</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CATÓLICO SAN JOSÉ OBRERO</td>
+                <td>88068</td>
+                <td class="data-n-d">N/A</td>
+                <td>6198 3823</td>
+                <td>2277 4707</td>
+            </tr>
+            <tr>
+                <td>C.E. CAT. ALBERTO RICARDO MELENDEZ MAZZINI</td>
+                <td>88069</td>
+                <td class="data-n-d">N/A</td>
+                <td>7887 4408</td>
+                <td>2292 3380</td>
+            </tr>
+            <tr>
+                <td>CED CATÓLICO FE Y ALEGRÍA SAN JOSÉ</td>
+                <td>88090</td>
+                <td class="data-n-d">N/A</td>
+                <td>7851 6153</td>
+                <td>2291 5021</td>
+            </tr>
+        </tbody>
+    </table>
+ <button id="print-button" onclick="window.print()">🖨️ Imprimir Listado</button>
+
+</body>
+</html>

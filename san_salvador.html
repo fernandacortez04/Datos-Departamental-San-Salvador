@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centros Educativos de San Salvador</title>
+    <style>
+        /* --- ESTILOS VISUALES PARA PANTALLA --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #e9ecef;
+            color: #343a40;
+        }
+        h1 {
+            color: #1e88e5;
+            text-align: center;
+            border-bottom: 4px solid #1e88e5;
+            padding-bottom: 12px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #d84315;
+            border-bottom: 2px solid #d84315;
+            margin-top: 40px;
+            padding-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #ffffff;
+        }
+        th, td {
+            border: 1px solid #dee2e6;
+            padding: 10px; /* Reducido un poco para impresión */
+            text-align: left;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        tr:hover {
+            background-color: #e9ecef;
+        }
+        .data-n-d {
+            color: #888;
+            font-style: italic;
+        }
+        
+        /* Estilo para el botón de Imprimir */
+        #print-button {
+            display: block;
+            margin: 20px auto;
+            background-color: #28a745; /* Verde */
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+        #print-button:hover {
+            background-color: #1e7e34;
+        }
+
+        /* --- ESTILOS ESPECÍFICOS PARA IMPRESIÓN (CSS Media Query) --- */
+        @media print {
+            /* Oculta el botón de imprimir cuando se imprime */
+            #print-button {
+                display: none;
+            }
+            /* Quita sombras y colores de fondo para ahorrar tinta */
+            body {
+                background-color: white !important;
+                margin: 0;
+            }
+            table {
+                box-shadow: none;
+            }
+            th {
+                background-color: #ccc !important; /* Gris simple para las cabeceras */
+                color: black !important;
+                -webkit-print-color-adjust: exact; /* Fuerza la impresión de colores si es necesario */
+                print-color-adjust: exact;
+            }
+            tr:nth-child(even) {
+                background-color: #eee !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>🏫 Clasificación de Instituciones Educativas (Parvularia y Básica)</h1>
+    
+    <h2>I. Instituciones de Educación Parvularia</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+                <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Esc. de Educ. Parvularia 11704 Soyapango</td>
+                <td>11704</td>
+                <td>Zoila V. Abarca M.</td>
+                <td>7728-9844</td>
+                <td>2276-2490</td>
+            </tr>
+            <tr>
+                <td>Esc. de Educ. Parvularia 11738</td>
+                <td>11738</td>
+                <td>María E. Alvarado</td>
+                <td>7856-2713</td>
+                <td>2276-2580</td>
+            </tr>
+            <tr>
+                <td>Esc. de Educ. Parvularia Las Margaritas</td>
+                <td>11855</td>
+                <td>Berta E. Meléndez R.</td>
+                <td>7820-2210</td>
+                <td>2276-2679</td>
+            </tr>
+            <tr>
+                <td>Esc. de Educ. Parvularia Col. Santa Lucía</td>
+                <td>11847</td>
+                <td>María I. C. De Rivas</td>
+                <td>7886-2180</td>
+                <td>2276-2110</td>
+            </tr>
+            <tr>
+                <td>Esc. de Educ. Parvularia de Santo Tomás</td>
+                <td>12053</td>
+                <td>Silvia E. Jovel S.</td>
+                <td>7729-1051</td>
+                <td>2330-1011</td>
+            </tr>
+            <tr>
+                <td>Esc. de Educ. Parvularia 12095 San Marcos</td>
+                <td>12095</td>
+                <td>Martha C. Abarca</td>
+                <td>7815-5674</td>
+                <td>2276-1360</td>
+            </tr>
+            <tr>
+                <td>Esc. de Educ. Parvularia de San Bartolo</td>
+                <td>11624</td>
+                <td>Ada M. De M. Avelar</td>
+                <td>7887-8777</td>
+                <td>2276-1790</td>
+            </tr>
+            <tr>
+                <td>Esc. de Educ. Parvularia San Martín</td>
+                <td>11956</td>
+                <td>María V. Mejía A.</td>
+                <td>7891-8977</td>
+                <td>2351-0377</td>
+            </tr>
+            <tr>
+                <td>Esc. de Educ. Parvularia Col. Amatepec</td>
+                <td>12042</td>
+                <td>María I. De G.</td>
+                <td>7855-2311</td>
+                <td>2332-9788</td>
+            </tr>
+            <tr>
+                <td>Esc. de Educ. Parvularia de San Juan O.</td>
+                <td>11930</td>
+                <td>Irma B. De Pérez</td>
+                <td>7837-7097</td>
+                <td>2332-9721</td>
+            </tr>
+            <tr>
+                <td>Esc. de Educ. Parvularia Col. Ciudad</td>
+                <td>11961</td>
+                <td>María A. Osorio</td>
+                <td>7949-8080</td>
+                <td>2278-2122</td>
+            </tr>
+            <tr>
+                <td>Esc. de Educ. Parvularia de Mejicanos</td>
+                <td>12080</td>
+                <td>Elsa O. De Torres</td>
+                <td>7877-6625</td>
+                <td>2226-0000</td>
+            </tr>
+            <tr>
+                <td>Esc. de Educ. Parvularia de Lourdes</td>
+                <td>12015</td>
+                <td>Patricia J. De P.</td>
+                <td>7727-8090</td>
+                <td>2352-0402</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>II. Centros Escolares (C.E.) y Escuelas de Educación Básica (E.N.B.)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+                <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Centro Escolar República de Alemania</td>
+                <td>10001</td>
+                <td>Flor Idalia L. V.</td>
+                <td>7820-2104</td>
+                <td>2276-1502</td>
+            </tr>
+            <tr>
+                <td>Centro Escolar Católico Nuestra Sra. Del P.</td>
+                <td>10222</td>
+                <td>Hermana E.</td>
+                <td>7748-1822</td>
+                <td>2276-1188</td>
+            </tr>
+            <tr>
+                <td>C.E. Cat. Cardenal S. L. Chávez</td>
+                <td>10034</td>
+                <td class="data-n-d">N/D</td>
+                <td class="data-n-d">N/D</td>
+                <td class="data-n-d">N/D</td>
+            </tr>
+            <tr>
+                <td>C.E. Colonia San Antonio Soyapango</td>
+                <td>11628</td>
+                <td>Carlos A. Portillo</td>
+                <td>7859-0091</td>
+                <td>2276-1582</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón El Limón Soyapango</td>
+                <td>11629</td>
+                <td>Juan C. Baires S.</td>
+                <td>7821-4455</td>
+                <td>2276-1184</td>
+            </tr>
+            <tr>
+                <td>C.E. Cat. Padre Mario V.</td>
+                <td>11634</td>
+                <td>María I. de C. A.</td>
+                <td>7879-1150</td>
+                <td>2276-1077</td>
+            </tr>
+            <tr>
+                <td>C.E. Los Conacastes II Soyapango</td>
+                <td>11631</td>
+                <td>María G. De O.</td>
+                <td>7869-7991</td>
+                <td>2276-0044</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón El Matazano</td>
+                <td>11637</td>
+                <td>Sandra R. P.</td>
+                <td>7815-4422</td>
+                <td>2276-2415</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón El Sauce</td>
+                <td>11639</td>
+                <td>José E. Z. Maravilla</td>
+                <td>7847-7977</td>
+                <td>2276-1100</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón El Progreso</td>
+                <td>11640</td>
+                <td>José E.</td>
+                <td>7727-8090</td>
+                <td>2276-2244</td>
+            </tr>
+            <tr>
+                <td>C.E. José R. Morán Soyapango</td>
+                <td>11642</td>
+                <td>J. E. Morán</td>
+                <td>7858-6922</td>
+                <td>2276-1025</td>
+            </tr>
+            <tr>
+                <td>C.E. Católico San José Soyapango</td>
+                <td>11645</td>
+                <td class="data-n-d">N/D</td>
+                <td>7854-5221</td>
+                <td>2276-1606</td>
+            </tr>
+            <tr>
+                <td>C.E. Cat. Espíritu Santo</td>
+                <td>11647</td>
+                <td class="data-n-d">N/D</td>
+                <td>7877-6625</td>
+                <td>2276-0240</td>
+            </tr>
+            <tr>
+                <td>C.E. Col. Los Ángeles 2</td>
+                <td>11648</td>
+                <td>María E. R. M.</td>
+                <td>7886-2180</td>
+                <td>2276-2591</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón El Tizatón</td>
+                <td>11649</td>
+                <td>Ana P. F. A.</td>
+                <td>7855-2311</td>
+                <td>2276-1400</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón Guadalupe</td>
+                <td>11651</td>
+                <td class="data-n-d">N/D</td>
+                <td>7837-7097</td>
+                <td>2276-2009</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón San Roque</td>
+                <td>11652</td>
+                <td>María I. C. De R.</td>
+                <td>7888-8110</td>
+                <td>2276-2220</td>
+            </tr>
+            <tr>
+                <td>C.E. Col. Popotlán</td>
+                <td>11654</td>
+                <td class="data-n-d">N/D</td>
+                <td>7880-9090</td>
+                <td>2276-1144</td>
+            </tr>
+            <tr>
+                <td>C.E. Presbitero L. O.</td>
+                <td>11656</td>
+                <td class="data-n-d">N/D</td>
+                <td>7886-2180</td>
+                <td>2276-2400</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón Santo Tomás</td>
+                <td>11988</td>
+                <td class="data-n-d">N/D</td>
+                <td>7728-9844</td>
+                <td>2276-1100</td>
+            </tr>
+            <tr>
+                <td>C.E. Col. Jardines de la Paz</td>
+                <td>12051</td>
+                <td class="data-n-d">N/D</td>
+                <td>7856-2713</td>
+                <td>2276-0240</td>
+            </tr>
+            <tr>
+                <td>C.E. Cat. San Francisco</td>
+                <td>12052</td>
+                <td class="data-n-d">N/D</td>
+                <td>7820-2210</td>
+                <td>2276-2220</td>
+            </tr>
+            <tr>
+                <td>C.E. Col. Montecarlos</td>
+                <td>12068</td>
+                <td class="data-n-d">N/D</td>
+                <td>7886-2180</td>
+                <td>2276-1606</td>
+            </tr>
+            <tr>
+                <td>C.E. Col. Santa Lucía</td>
+                <td>12069</td>
+                <td class="data-n-d">N/D</td>
+                <td>7729-1051</td>
+                <td>2276-2490</td>
+            </tr>
+            <tr>
+                <td>C.E. Walter Thilo D.</td>
+                <td>12072</td>
+                <td class="data-n-d">N/D</td>
+                <td>7815-5674</td>
+                <td>2276-2580</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón Lomas del T.</td>
+                <td>12084</td>
+                <td class="data-n-d">N/D</td>
+                <td>7887-8777</td>
+                <td>2276-2679</td>
+            </tr>
+            <tr>
+                <td>C.E. Caserío Los Izotes</td>
+                <td>12085</td>
+                <td class="data-n-d">N/D</td>
+                <td>7891-8977</td>
+                <td>2276-2110</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón Las Casitas</td>
+                <td>12088</td>
+                <td class="data-n-d">N/D</td>
+                <td>7855-2311</td>
+                <td>2276-1360</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón Las Delicias</td>
+                <td>12089</td>
+                <td class="data-n-d">N/D</td>
+                <td>7949-8080</td>
+                <td>2276-1790</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón El Carmen</td>
+                <td>12093</td>
+                <td class="data-n-d">N/D</td>
+                <td>7877-6625</td>
+                <td>2351-0377</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón El Ranchador</td>
+                <td>12097</td>
+                <td class="data-n-d">N/D</td>
+                <td>7727-8090</td>
+                <td>2332-9788</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón El Rosario</td>
+                <td>12099</td>
+                <td class="data-n-d">N/D</td>
+                <td>7886-2180</td>
+                <td>2332-9721</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón La Joya</td>
+                <td>12101</td>
+                <td class="data-n-d">N/D</td>
+                <td>7729-1051</td>
+                <td>2278-2122</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón Joya Galana</td>
+                <td>12102</td>
+                <td class="data-n-d">N/D</td>
+                <td>7815-5674</td>
+                <td>2226-0000</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón El Matazano</td>
+                <td>12103</td>
+                <td class="data-n-d">N/D</td>
+                <td>7887-8777</td>
+                <td>2352-0402</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón San Nicolás</td>
+                <td>12104</td>
+                <td class="data-n-d">N/D</td>
+                <td>7891-8977</td>
+                <td>2276-1400</td>
+            </tr>
+            <tr>
+                <td>C.E. Cat. L. C. La Paz</td>
+                <td>12111</td>
+                <td class="data-n-d">N/D</td>
+                <td>7855-2311</td>
+                <td>2276-1400</td>
+            </tr>
+            <tr>
+                <td>C.E. Hacienda Agua Caliente</td>
+                <td>12112</td>
+                <td class="data-n-d">N/D</td>
+                <td>7949-8080</td>
+                <td>2276-2009</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón Las Casitas</td>
+                <td>12113</td>
+                <td class="data-n-d">N/D</td>
+                <td>7877-6625</td>
+                <td>2276-2220</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón San Diego</td>
+                <td>12115</td>
+                <td class="data-n-d">N/D</td>
+                <td>7727-8090</td>
+                <td>2276-1144</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón Joya Grande</td>
+                <td>12116</td>
+                <td class="data-n-d">N/D</td>
+                <td>7886-2180</td>
+                <td>2276-2400</td>
+            </tr>
+            <tr>
+                <td>C.E. Cantón La Joya</td>
+                <td>12117</td>
+                <td class="data-n-d">N/D</td>
+                <td>7729-1051</td>
+                <td>2276-1100</td>
+            </tr>
+        </tbody>
+    </table>
+       <button id="print-button" onclick="window.print()">🖨️ Imprimir Listado</button>
+
+</body>
+</html>

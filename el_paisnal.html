@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centros Educativos de El Paisnal</title>
+    <style>
+        /* --- ESTILOS VISUALES PARA PANTALLA --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #e9ecef;
+            color: #343a40;
+        }
+        h1 {
+            color: #1e88e5;
+            text-align: center;
+            border-bottom: 4px solid #1e88e5;
+            padding-bottom: 12px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #d84315;
+            border-bottom: 2px solid #d84315;
+            margin-top: 40px;
+            padding-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #ffffff;
+        }
+        th, td {
+            border: 1px solid #dee2e6;
+            padding: 10px; /* Reducido un poco para impresión */
+            text-align: left;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        tr:hover {
+            background-color: #e9ecef;
+        }
+        .data-n-d {
+            color: #888;
+            font-style: italic;
+        }
+        
+        /* Estilo para el botón de Imprimir */
+        #print-button {
+            display: block;
+            margin: 20px auto;
+            background-color: #28a745; /* Verde */
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+        #print-button:hover {
+            background-color: #1e7e34;
+        }
+
+        /* --- ESTILOS ESPECÍFICOS PARA IMPRESIÓN (CSS Media Query) --- */
+        @media print {
+            /* Oculta el botón de imprimir cuando se imprime */
+            #print-button {
+                display: none;
+            }
+            /* Quita sombras y colores de fondo para ahorrar tinta */
+            body {
+                background-color: white !important;
+                margin: 0;
+            }
+            table {
+                box-shadow: none;
+            }
+            th {
+                background-color: #ccc !important; /* Gris simple para las cabeceras */
+                color: black !important;
+                -webkit-print-color-adjust: exact; /* Fuerza la impresión de colores si es necesario */
+                print-color-adjust: exact;
+            }
+            tr:nth-child(even) {
+                background-color: #eee !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🏫Clasificación de Instituciones Educativas (Parvularia y Básica)</h1>
+
+    <h2>I. Centros y Complejos Educativos (C.E./C.E.D.)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+               <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>C.E.D. HACIENDA COLIMA CANTÓN EL TULE</td>
+                <td>11372</td>
+                <td>Ronald Oswaldo Solorzano</td>
+                <td>7610 6530</td>
+                <td>7010 0915</td>
+            </tr>
+            <tr>
+                <td>C.E.D. HACIENDA COLIMA CANTÓN EL TULE</td>
+                <td>11372</td>
+                <td>Susana Rivera Hernandez (FD)</td>
+                <td>7323 2850</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>C.E.D. HACIENDA COLIMA CANTÓN EL TULE</td>
+                <td>11372</td>
+                <td>Marcela Castillo</td>
+                <td>7277 6084</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>C.E.D. HACIENDA COLIMA CANTÓN EL TULE</td>
+                <td>11372</td>
+                <td>Yolanda Alvarado</td>
+                <td>7342 2375</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR PRIMERO DE JULIO DE 1823</td>
+                <td>11374</td>
+                <td class="data-n-d">N/A</td>
+                <td>7581 4045</td>
+                <td>2309 0022</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN LAS DELICIAS</td>
+                <td>11375</td>
+                <td class="data-n-d">N/A</td>
+                <td>6135 1573</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN POTRERO GRANDE</td>
+                <td>11376</td>
+                <td>Víctor Borrayo</td>
+                <td>7944 3707</td>
+                <td>7205 5527</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO CANTÓN EL TULE</td>
+                <td>11377</td>
+                <td class="data-n-d">N/A</td>
+                <td>7412 5136</td>
+                <td>2355 5345</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO HERBERT DE SOLA</td>
+                <td>11378</td>
+                <td class="data-n-d">N/A</td>
+                <td>7014 3552</td>
+                <td>2555 8837</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN SAN RAFAEL</td>
+                <td>11379</td>
+                <td>Jose Antonio Morales (FD)</td>
+                <td>7894 4493</td>
+                <td>2306 4078</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR COMUNIDAD "EL TULE 1"</td>
+                <td>60375</td>
+                <td class="data-n-d">N/A</td>
+                <td>7842 6446</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>C.E. MONSEÑOR GREGORIO ROSA CHAVEZ</td>
+                <td>60306</td>
+                <td class="data-n-d">N/A</td>
+                <td>6134 7839</td>
+                <td>2301 5347</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN EL TRONADOR</td>
+                <td>70014</td>
+                <td class="data-n-d">N/A</td>
+                <td>7556 7392</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>C.E.D. CANTÓN SAN FRANCISCO DOS CERROS</td>
+                <td>70015</td>
+                <td class="data-n-d">N/A</td>
+                <td>7602 4464</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN POTRERO GRANDE</td>
+                <td>70016</td>
+                <td class="data-n-d">N/A</td>
+                <td>7269 9422</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN SAN ANTONIO GRANDE</td>
+                <td>70017</td>
+                <td class="data-n-d">N/A</td>
+                <td>7062 1260</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CASERÍO EL VERDÍO</td>
+                <td>70018</td>
+                <td class="data-n-d">N/A</td>
+                <td>7588 1899</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>C.E. CASERÍO FE CANTÓN SAN DIEGO</td>
+                <td>70019</td>
+                <td>Evelyn Portillo Sandoval</td>
+                <td>7673 7838</td>
+                <td>2517 9650</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN EL MATEZANO</td>
+                <td>70098</td>
+                <td class="data-n-d">N/A</td>
+                <td>7500 1593</td>
+                <td>7740 9824</td>
+            </tr>
+            <tr>
+                <td>C.E. CASERÍO SANTA CORTEZ CANTÓN NATIVIDAD</td>
+                <td>86381</td>
+                <td class="data-n-d">N/A</td>
+                <td>7675 5946</td>
+                <td>2532 3114</td>
+            </tr>
+            <tr>
+                <td>C.E. CASERÍO HUTIAPA CANTÓN SAN RAFAEL</td>
+                <td>86385</td>
+                <td class="data-n-d">N/A</td>
+                <td>7751 5461</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CASERÍO EL CHAPARRAL</td>
+                <td>86403</td>
+                <td class="data-n-d">N/A</td>
+                <td>7659 4860</td>
+                <td>2033 9387</td>
+            </tr>
+        </tbody>
+    </table>
+     <button id="print-button" onclick="window.print()">🖨️ Imprimir Listado</button>
+
+</body>
+</html>

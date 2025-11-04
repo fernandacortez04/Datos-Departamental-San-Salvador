@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clasificación de Centros Educativos (Rosario de Mora)</title>
+  <style>
+        /* --- ESTILOS VISUALES PARA PANTALLA --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #e9ecef;
+            color: #343a40;
+        }
+        h1 {
+            color: #1e88e5;
+            text-align: center;
+            border-bottom: 4px solid #1e88e5;
+            padding-bottom: 12px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #d84315;
+            border-bottom: 2px solid #d84315;
+            margin-top: 40px;
+            padding-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #ffffff;
+        }
+        th, td {
+            border: 1px solid #dee2e6;
+            padding: 10px; /* Reducido un poco para impresión */
+            text-align: left;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        tr:hover {
+            background-color: #e9ecef;
+        }
+        .data-n-d {
+            color: #888;
+            font-style: italic;
+        }
+        
+        /* Estilo para el botón de Imprimir */
+        #print-button {
+            display: block;
+            margin: 20px auto;
+            background-color: #28a745; /* Verde */
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+        #print-button:hover {
+            background-color: #1e7e34;
+        }
+
+        /* --- ESTILOS ESPECÍFICOS PARA IMPRESIÓN (CSS Media Query) --- */
+        @media print {
+            /* Oculta el botón de imprimir cuando se imprime */
+            #print-button {
+                display: none;
+            }
+            /* Quita sombras y colores de fondo para ahorrar tinta */
+            body {
+                background-color: white !important;
+                margin: 0;
+            }
+            table {
+                box-shadow: none;
+            }
+            th {
+                background-color: #ccc !important; /* Gris simple para las cabeceras */
+                color: black !important;
+                -webkit-print-color-adjust: exact; /* Fuerza la impresión de colores si es necesario */
+                print-color-adjust: exact;
+            }
+            tr:nth-child(even) {
+                background-color: #eee !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>📋 Clasificación de Centros Educativos (Municipio de ROSARIO DE MORA)</h1>
+
+    <h2>I. Centros Educativos (C.E.) y Complejos Educativos (C.D.)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+                <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>COMPLEJO EDUCATIVO MANUEL JOSÉ ARCE</td>
+                <td>11471</td>
+                <td>Francisco Javier Ponce de Paz</td>
+                <td>7894 6501</td>
+                <td>7682 9253</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR EL CARRIZAL</td>
+                <td>11472</td>
+                <td>Hilda Carolina Santos</td>
+                <td>7734 7760</td>
+                <td>2280 1237</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR REPÚBLICA DE AUSTRIA</td>
+                <td>11475</td>
+                <td class="data-n-d">N/A</td>
+                <td>7373 9131</td>
+                <td>7131 1283</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO CANTÓN PALO GRANDE</td>
+                <td>11477</td>
+                <td class="data-n-d">N/A</td>
+                <td>7390 4399</td>
+                <td>2280 9168</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN AMAYÓN</td>
+                <td>70041</td>
+                <td>Guillermo Coreas</td>
+                <td>6805 1316</td>
+                <td>7418 1204</td>
+            </tr>
+            <tr>
+                <td>CCED. CAS. PLAN DEL MANGO CANTÓN AMAYÓN</td>
+                <td>70042</td>
+                <td>Claudia Moreira de Marquez</td>
+                <td>7510 5072</td>
+                <td>6018 3715</td>
+            </tr>
+            <tr>
+                <td>CE CASERÍO LAS MORENAS CANTÓN AMAYÓN</td>
+                <td>70043</td>
+                <td class="data-n-d">N/A</td>
+                <td>7325 1902</td>
+                <td>7602 5742</td>
+            </tr>
+            <tr>
+                <td>CE CASERÍO LAS VICTORIAS CANTÓN AMAYÓN</td>
+                <td>70044</td>
+                <td class="data-n-d">N/A</td>
+                <td>7659 4080</td>
+                <td>7474 6949</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTON LOMA Y MEDIA</td>
+                <td>70049</td>
+                <td class="data-n-d">N/A</td>
+                <td>7951 2865</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR ELSA CARRILLO DE MENDOZA</td>
+                <td>70050</td>
+                <td class="data-n-d">N/A</td>
+                <td>6108 8563</td>
+                <td>2517 7513</td>
+            </tr>
+            <tr>
+                <td>CE CAS LAS MARGARITAS CANTÓN SAN RAMÓN</td>
+                <td>70059</td>
+                <td>Ana del Rosario Rodríguez</td>
+                <td>7223 6272</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>CE CASERÍO CANTÓN SAN RAMÓN</td>
+                <td>70060</td>
+                <td class="data-n-d">N/A</td>
+                <td>7758 0803</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN SAN RAMÓN</td>
+                <td>86329</td>
+                <td class="data-n-d">N/A</td>
+                <td>7887 4426</td>
+                <td>2277 4002</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN EL HUIZULO</td>
+                <td>86330</td>
+                <td class="data-n-d">N/A</td>
+                <td>7693 4099</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN CERCO DE PIEDRA</td>
+                <td>86401</td>
+                <td>Blanca Flor Vasquez</td>
+                <td>7584 2949</td>
+                <td>7584 2949</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CATÓLICO OBLATAS AL DIVINO AMOR</td>
+                <td>88095</td>
+                <td>José Heriberto Guzmán Martínez</td>
+                <td>7980 3895</td>
+                <td>2130 2070</td>
+            </tr>
+            <tr>
+                <td>ESCUELA CRISTIANA ROSARIO DE MORA (Privada)</td>
+                <td>20437</td>
+                <td class="data-n-d">N/A</td>
+                <td>7704 7382</td>
+                <td>2399 0004</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN LAS BARROSAS</td>
+                <td>11474</td>
+                <td>Saul Urquilla Flores</td>
+                <td>7701 4606</td>
+                <td>7119 1010</td>
+            </tr>
+        </tbody>
+    </table>
+ <button id="print-button" onclick="window.print()">🖨️ Imprimir Listado</button>
+
+</body>
+</html>

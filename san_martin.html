@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centros Educativos de San Martín</title>
+ <style>
+        /* --- ESTILOS VISUALES PARA PANTALLA --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #e9ecef;
+            color: #343a40;
+        }
+        h1 {
+            color: #1e88e5;
+            text-align: center;
+            border-bottom: 4px solid #1e88e5;
+            padding-bottom: 12px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #d84315;
+            border-bottom: 2px solid #d84315;
+            margin-top: 40px;
+            padding-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #ffffff;
+        }
+        th, td {
+            border: 1px solid #dee2e6;
+            padding: 10px; /* Reducido un poco para impresión */
+            text-align: left;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        tr:hover {
+            background-color: #e9ecef;
+        }
+        .data-n-d {
+            color: #888;
+            font-style: italic;
+        }
+        
+        /* Estilo para el botón de Imprimir */
+        #print-button {
+            display: block;
+            margin: 20px auto;
+            background-color: #28a745; /* Verde */
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+        #print-button:hover {
+            background-color: #1e7e34;
+        }
+
+        /* --- ESTILOS ESPECÍFICOS PARA IMPRESIÓN (CSS Media Query) --- */
+        @media print {
+            /* Oculta el botón de imprimir cuando se imprime */
+            #print-button {
+                display: none;
+            }
+            /* Quita sombras y colores de fondo para ahorrar tinta */
+            body {
+                background-color: white !important;
+                margin: 0;
+            }
+            table {
+                box-shadow: none;
+            }
+            th {
+                background-color: #ccc !important; /* Gris simple para las cabeceras */
+                color: black !important;
+                -webkit-print-color-adjust: exact; /* Fuerza la impresión de colores si es necesario */
+                print-color-adjust: exact;
+            }
+            tr:nth-child(even) {
+                background-color: #eee !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+ <h1>🏫 Clasificación de Instituciones Educativas (Parvularia y Básica)</h1>
+
+    <h2>I. Escuelas de Educación Parvularia (EE.PP.)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+                <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>E.E. PARVULARIA MARGARITA OVIEDO DE VENUTOLO</td>
+                <td>11502</td>
+                <td class="data-n-d">N/A</td>
+                <td>7201 5184</td>
+                <td>2200 2758</td>
+            </tr>
+            <tr>
+                <td>E.E. PARV. MARGARITA TULAS DE MORAN</td>
+                <td>11509</td>
+                <td>Marina del Carmen S Silva de Valdez</td>
+                <td>7874 7348</td>
+                <td>2512 1166</td>
+            </tr>
+            <tr>
+                <td>E.E. PARVULARIA URB. SANTA TERESA</td>
+                <td>13736</td>
+                <td class="data-n-d">N/A</td>
+                <td>7598 2797</td>
+                <td>2130 1116</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>II. Centros y Complejos Educativos (C.E./C.E.D.)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+                <th>Maestro(a)</th>>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>CENTRO ESCOLAR RESIDENCIAL ALTA VISTA</td>
+                <td>10160</td>
+                <td>Roberto Carlos Cornejo Lara</td>
+                <td>7986 3030</td>
+                <td>2253 8566</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR COLONIA MORAZÁN</td>
+                <td>11408</td>
+                <td>moris clemente hernandez cuellar</td>
+                <td>7934 4671</td>
+                <td>2224 3706</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR URB. SANTA TERESA</td>
+                <td>11501</td>
+                <td>angel wilfredo orantes rivas</td>
+                <td>7660 9930</td>
+                <td>2258 4442</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO COLONIA TIERRA VIRGEN</td>
+                <td>11499</td>
+                <td>miguel angel mercado alvarenga</td>
+                <td>6075 1312</td>
+                <td>2130 5616</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR COLONIA SAN MARTÍN DE PORRES</td>
+                <td>11503</td>
+                <td class="data-n-d">N/A</td>
+                <td>7743 8929</td>
+                <td>2258 0509</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR OLOR PALME</td>
+                <td>11500</td>
+                <td>alba danibel quijano</td>
+                <td>7805 3962</td>
+                <td>2258 6119</td>
+            </tr>
+            <tr>
+                <td>INSTITUTO NACIONAL DE SAN MARTÍN</td>
+                <td>11505</td>
+                <td class="data-n-d">N/A</td>
+                <td>7995 1271</td>
+                <td>2258 0514</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO SAN MARTÍN</td>
+                <td>11506</td>
+                <td class="data-n-d">N/A</td>
+                <td>7265 9908</td>
+                <td>2258 1019</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO JORGE LARDÉ</td>
+                <td>11507</td>
+                <td>victormanuel carranza melvin rolando</td>
+                <td>7497 3723</td>
+                <td>2258 0035</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN SAN JOSÉ PRIMERO</td>
+                <td>11510</td>
+                <td class="data-n-d">N/A</td>
+                <td>7860 6930</td>
+                <td>2255 2143</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR COLONIA LA PALMA, CANTÓN LA PALMA</td>
+                <td>11508</td>
+                <td>omar miranda</td>
+                <td>7940 2905</td>
+                <td>2258 4797</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN EL ROSARIO</td>
+                <td>11511</td>
+                <td class="data-n-d">N/A</td>
+                <td>7985 9024</td>
+                <td>2305 4558</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN EL SAUCE</td>
+                <td>11515</td>
+                <td class="data-n-d">N/A</td>
+                <td>7964 5071</td>
+                <td>2131 8993</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN ANIMAS</td>
+                <td>11514</td>
+                <td>wilma luz guardado</td>
+                <td>6079 5582</td>
+                <td>2304 0502</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN LAS DELICIAS</td>
+                <td>11517</td>
+                <td>jose elias arias quijano</td>
+                <td>7695 5040</td>
+                <td>2554 1440</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO CANTÓN LA FLOR</td>
+                <td>11516</td>
+                <td class="data-n-d">N/A</td>
+                <td>7060 7093</td>
+                <td>2512 6687</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR COLONIA ROSA LINDA</td>
+                <td>11518</td>
+                <td>jelsy carlota molina quijano</td>
+                <td>6309 6663</td>
+                <td>2305 0160</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN LA PALMA</td>
+                <td>11512</td>
+                <td>carlos ernestoviveros espinoza</td>
+                <td>7430 8567</td>
+                <td>2258 1248</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR COMUNIDAD SANTA MARÍA</td>
+                <td>14837</td>
+                <td class="data-n-d">N/A</td>
+                <td>7522 1479</td>
+                <td>2533 0689</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR EL MOJÓN, CANTÓN LA FLOR</td>
+                <td>70061</td>
+                <td class="data-n-d">N/A</td>
+                <td>7234 5701</td>
+                <td>2101 3608</td>
+            </tr>
+            <tr>
+                <td>C.E. CAS COM VALLE LAS DELICIAS, C. LAS DELICIAS</td>
+                <td>70064</td>
+                <td class="data-n-d">N/A</td>
+                <td>7466 5507</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CASERÍO APANCINO</td>
+                <td>70062</td>
+                <td class="data-n-d">N/A</td>
+                <td>7389 4553</td>
+                <td>7389 4553</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN SAN JOSÉ SEGUNDO</td>
+                <td>70065</td>
+                <td class="data-n-d">N/A</td>
+                <td>7948 8286</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>C.E. CASERÍO COMUNIDAD SAN ANDRÉS</td>
+                <td>70063</td>
+                <td>eduardo echeverria preza</td>
+                <td>7401 6122</td>
+                <td>2542 4755</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR COMUNIDAD AARON JOAQUÍN</td>
+                <td>864038</td>
+                <td>fatima stefany guerra mercado</td>
+                <td>7633 7933</td>
+                <td>2255 2592</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CATÓLICO SAN MARTÍN OBISPO</td>
+                <td>88098</td>
+                <td class="data-n-d">N/A</td>
+                <td>7768 5030</td>
+                <td>2258 2272</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR 4 DE OCTUBRE 2007</td>
+                <td>90055</td>
+                <td class="data-n-d">N/A</td>
+                <td>7999 3569</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR ION CORTINA</td>
+                <td>90031</td>
+                <td class="data-n-d">N/A</td>
+                <td>6145 6655</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR PUTULUIO GRANDE</td>
+                <td>10650</td>
+                <td>willian orlando fuentes candelario</td>
+                <td>7412 4902</td>
+                <td>7526 5250</td>
+            </tr>
+            <tr>
+                <td>COLEGIO PROFESORA MERCEDES MATI DE LUARCA (Privado)</td>
+                <td>20445</td>
+                <td class="data-n-d">N/A</td>
+                <td>7067 6159</td>
+                <td>2295 3961</td>
+            </tr>
+            <tr>
+                <td>COLEGIO SIGLO XXII (Privado)</td>
+                <td>20449</td>
+                <td class="data-n-d">N/A</td>
+                <td>7747 9857</td>
+                <td>2258 0524</td>
+            </tr>
+            <tr>
+                <td>COLEGIO LUTERANO ABELINA CENTENO DE GÓMEZ (Privado)</td>
+                <td>20453</td>
+                <td class="data-n-d">N/A</td>
+                <td>6115 9537</td>
+                <td>2130 2925</td>
+            </tr>
+            <tr>
+                <td>COLEGIO PANCHO LARA (Privado)</td>
+                <td>20460</td>
+                <td class="data-n-d">N/A</td>
+                <td>7836 6115</td>
+                <td>2295 2691</td>
+            </tr>
+            <tr>
+                <td>LICEO CULTURAL VICTOR MANUEL SIGÜENZA (Privado)</td>
+                <td>21430</td>
+                <td class="data-n-d">N/A</td>
+                <td>7171 8609</td>
+                <td>2296 1021</td>
+            </tr>
+            <tr>
+                <td>COLEGIO REVERENDO GRANAHALDO (Privado)</td>
+                <td>20765</td>
+                <td class="data-n-d">N/A</td>
+                <td>6103 3949</td>
+                <td>2295 6014</td>
+            </tr>
+            <tr>
+                <td>LICEO 1º DE OCTUBRE (Privado)</td>
+                <td>20448</td>
+                <td class="data-n-d">N/A</td>
+                <td>7930 9477</td>
+                <td>2258 1920</td>
+            </tr>
+            <tr>
+                <td>COLEGIO SAN PABLO DE LA CIUDAD DE SAN MARTÍN (Privado)</td>
+                <td>20452</td>
+                <td class="data-n-d">N/A</td>
+                <td>7944 5346</td>
+                <td>2252 7377</td>
+            </tr>
+            <tr>
+                <td>LICEO CRISTO RDO JUAN BUENO DEL C. LAS DELICIAS (Privado)</td>
+                <td>20451</td>
+                <td class="data-n-d">N/A</td>
+                <td>7591 1948</td>
+                <td>7802 7337</td>
+            </tr>
+            <tr>
+                <td>COLEGIO EUCARÍSTICO MERCEDARIO (Privado)</td>
+                <td>21299</td>
+                <td class="data-n-d">N/A</td>
+                <td>7883 5145</td>
+                <td>2566 5097</td>
+            </tr>
+            <tr>
+                <td>COLEGIO MELVIN CALVIN (Privado)</td>
+                <td>21416</td>
+                <td class="data-n-d">N/A</td>
+                <td>7672 3427</td>
+                <td>2251 0942</td>
+            </tr>
+            <tr>
+                <td>COLEGIO PROFESOR ROMEO ASENCIO (Privado)</td>
+                <td>21469</td>
+                <td class="data-n-d">N/A</td>
+                <td>7532 3570</td>
+                <td>2531 1104</td>
+            </tr>
+            <tr>
+                <td>COLEGIO SAMUEL ADAMS (Privado)</td>
+                <td>21478</td>
+                <td class="data-n-d">N/A</td>
+                <td>7291 1781</td>
+                <td>2124 1623</td>
+            </tr>
+            <tr>
+                <td>COLEGIO MARGARITA SALAS (Privado)</td>
+                <td>21511</td>
+                <td class="data-n-d">N/A</td>
+                <td>7269 1116</td>
+                <td>2253 3734</td>
+            </tr>
+            <tr>
+                <td>COLEGIO FERNAND LLORT CHOUSSY (Privado)</td>
+                <td>25943</td>
+                <td class="data-n-d">N/A</td>
+                <td>7329 9332</td>
+                <td>2563 0316</td>
+            </tr>
+        </tbody>
+    </table>
+     <button id="print-button" onclick="window.print()">🖨️ Imprimir Listado</button>
+
+
+</body>
+</html>

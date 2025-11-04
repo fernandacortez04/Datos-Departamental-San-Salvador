@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centros Educativos de Tonacatepeque</title>
+  <style>
+        /* --- ESTILOS VISUALES PARA PANTALLA --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #e9ecef;
+            color: #343a40;
+        }
+        h1 {
+            color: #1e88e5;
+            text-align: center;
+            border-bottom: 4px solid #1e88e5;
+            padding-bottom: 12px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #d84315;
+            border-bottom: 2px solid #d84315;
+            margin-top: 40px;
+            padding-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #ffffff;
+        }
+        th, td {
+            border: 1px solid #dee2e6;
+            padding: 10px; /* Reducido un poco para impresión */
+            text-align: left;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        tr:hover {
+            background-color: #e9ecef;
+        }
+        .data-n-d {
+            color: #888;
+            font-style: italic;
+        }
+        
+        /* Estilo para el botón de Imprimir */
+        #print-button {
+            display: block;
+            margin: 20px auto;
+            background-color: #28a745; /* Verde */
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+        #print-button:hover {
+            background-color: #1e7e34;
+        }
+
+        /* --- ESTILOS ESPECÍFICOS PARA IMPRESIÓN (CSS Media Query) --- */
+        @media print {
+            /* Oculta el botón de imprimir cuando se imprime */
+            #print-button {
+                display: none;
+            }
+            /* Quita sombras y colores de fondo para ahorrar tinta */
+            body {
+                background-color: white !important;
+                margin: 0;
+            }
+            table {
+                box-shadow: none;
+            }
+            th {
+                background-color: #ccc !important; /* Gris simple para las cabeceras */
+                color: black !important;
+                -webkit-print-color-adjust: exact; /* Fuerza la impresión de colores si es necesario */
+                print-color-adjust: exact;
+            }
+            tr:nth-child(even) {
+                background-color: #eee !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🏫 Clasificación de Instituciones Educativas (Parvularia y Básica)E</h1>
+    
+    <h2>I. Escuelas de Educación Parvularia (EE.PP.)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+               <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>C.E. PARVULARIA PROFESORA ANTONIA DE LEIVA</td>
+                <td>21567</td>
+                <td class="data-n-d">N/A</td>
+                <td>7069 4575</td>
+                <td>2553 8082</td>
+            </tr>
+            <tr>
+                <td>C.E. PARVULARIA PROFESORA BERTHA ARILINA MOLINA</td>
+                <td>11754</td>
+                <td>ROBERTO CARLOS CORNEJO LARA</td>
+                <td>7025 3684</td>
+                <td>2527 1827</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>II. Centros y Complejos Educativos (C.E./C.E.D.)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+                <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>CENTRO ESCOLAR ROSENDO RODRÍGUEZ</td>
+                <td>11743</td>
+                <td>Elida Beatriz Díaz de Rivas</td>
+                <td>7663 5652</td>
+                <td>7468 9773</td>
+            </tr>
+            <tr>
+                <td>C.E. PROFESOR SALVADOR CAÑAS</td>
+                <td>11744</td>
+                <td>Guadalupe Martínez Quijano</td>
+                <td>7263 3125</td>
+                <td>6313 1771</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN VERACRUZ</td>
+                <td>11745</td>
+                <td>Gabriela Olivia Escobar Elías</td>
+                <td>7717 8784</td>
+                <td>6400 3778</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN VERACRUZ</td>
+                <td>11746</td>
+                <td>Gabriela Olivia Escobar</td>
+                <td class="data-n-d">N/A</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>C.E. POETA EUGENIO MARTÍNEZ ORANTES</td>
+                <td>11748</td>
+                <td class="data-n-d">N/A</td>
+                <td>6079 8581</td>
+                <td>2513 6786</td>
+            </tr>
+            <tr>
+                <td>C.E. PRESBÍTERO MANUEL AGUILAR</td>
+                <td>11755</td>
+                <td class="data-n-d">N/A</td>
+                <td>7440 8955</td>
+                <td>2522 1208</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR DOCTOR WALDO CHÁVEZ VELASCO</td>
+                <td>11756</td>
+                <td class="data-n-d">N/A</td>
+                <td>6308 8181</td>
+                <td>2522 1466</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR ALTAVISTA</td>
+                <td>14806</td>
+                <td>Romel A. Cordova</td>
+                <td>6141 7470</td>
+                <td>2522 6707</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR LA CIMA DOS</td>
+                <td>14840</td>
+                <td>Raúl Amaya Lovato</td>
+                <td>6106 8044</td>
+                <td>7388 1198</td>
+            </tr>
+            <tr>
+                <td>C.E. URB. CUMBRES DE SAN BARTOLO</td>
+                <td>60247</td>
+                <td>Carmen Marcelina Valenzuela de peña</td>
+                <td>7539 4051</td>
+                <td>6171 5026</td>
+            </tr>
+            <tr>
+                <td>C.E. CAS RES. ALTAVISTA CANTÓN VERACRUZ</td>
+                <td>10250</td>
+                <td class="data-n-d">N/A</td>
+                <td>6637 2134</td>
+                <td>2100 0483</td>
+            </tr>
+            <tr>
+                <td>C.E. CAS RES. ALTAVISTA CANTÓN VERACRUZ</td>
+                <td>10250</td>
+                <td>Luis Nicolás Carpio</td>
+                <td class="data-n-d">N/A</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>C.E. DRA. CARMEN DEL MORAL GONZÁLEZ</td>
+                <td>70087</td>
+                <td>Faustino Abelardo Carpio Sandoval</td>
+                <td>6047 9940</td>
+                <td>2131 8630</td>
+            </tr>
+            <tr>
+                <td>C.E. DOCTORA MATILDE ELENA LÓPEZ</td>
+                <td>70088</td>
+                <td class="data-n-d">N/A</td>
+                <td>7396 2333</td>
+                <td><span style="color:#d84315;">(Error en columna)</span></td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CASERÍO VALLE NUEVO</td>
+                <td>70089</td>
+                <td class="data-n-d">N/A</td>
+                <td>7066 3121</td>
+                <td>2232 8217</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CASERÍO LOS PARADA</td>
+                <td>70091</td>
+                <td>Melvin Rolando Rauda Márquez</td>
+                <td>7017 7218</td>
+                <td>2257 5528</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN LA UNIÓN</td>
+                <td>70093</td>
+                <td class="data-n-d">N/A</td>
+                <td>7324 6224</td>
+                <td>2292 2806</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN TIERRA BLANCA</td>
+                <td>86225</td>
+                <td class="data-n-d">N/A</td>
+                <td>7646 5068</td>
+                <td>2522 0922</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CASERÍO LA LOMA</td>
+                <td>86306</td>
+                <td class="data-n-d">N/A</td>
+                <td>7458 9587</td>
+                <td>2522 1041</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO DISTRITO ITALIA</td>
+                <td>11741</td>
+                <td>Carlos Eduardo García</td>
+                <td>7995 2388</td>
+                <td>2503 7940</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO FE Y ALEGRÍA</td>
+                <td>11751</td>
+                <td>MARIBELLE SOL SOL</td>
+                <td class="data-n-d">N/A</td>
+                <td>2203 6311</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO CATÓLICO RICARDO POMA</td>
+                <td>88156</td>
+                <td>STANLEY MAYÉN CARRILLO</td>
+                <td><span style="color:#d84315;">(No es móvil)</span></td>
+                <td>2203 7546</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR ARTESANOS DEL FUTURO</td>
+                <td>90000</td>
+                <td>JERIK OMAR LÓPEZ CARRILLO</td>
+                <td>7598 8807</td>
+                <td>2522 0231</td>
+            </tr>
+            <tr>
+                <td>C.E. CENTRO CRISTIANO LA INOCENCIA NUEVA JERUSALÉN</td>
+                <td>10246</td>
+                <td class="data-n-d">N/A</td>
+                <td>7859 0373</td>
+                <td>2131 3208</td>
+            </tr>
+            <tr>
+                <td>C.E. PROF. MARÍA INOCENCIA DE PAREDES</td>
+                <td>11740</td>
+                <td>WILLIAM STANLEY MARROQUÍN</td>
+                <td>7953 8018</td>
+                <td>2279 7588</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN EL ROSARIO</td>
+                <td>11746</td>
+                <td class="data-n-d">N/A</td>
+                <td>7145 7911</td>
+                <td>7381 7145</td>
+            </tr>
+            <tr>
+                <td>C.E. PROFESOR EMILIO URRUTIA LÓPEZ</td>
+                <td>11753</td>
+                <td>ANTONIO MONTES BONILLA</td>
+                <td>7909 9153</td>
+                <td>2522 0824</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN LAS FLORES</td>
+                <td>11757</td>
+                <td class="data-n-d">N/A</td>
+                <td>7746 4270</td>
+                <td>2280 5783</td>
+            </tr>
+            <tr>
+                <td>C.E. CASERÍO EL ROSARIO CANTÓN EL ROSARIO</td>
+                <td>70086</td>
+                <td class="data-n-d">N/A</td>
+                <td>7214 1563</td>
+                <td>2354 1149</td>
+            </tr>
+            <tr>
+                <td>C.E. CASERÍO ESC. LOS HÉROES</td>
+                <td>70094</td>
+                <td class="data-n-d">N/A</td>
+                <td>7752 4269</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+        </tbody>
+    </table>
+ <button id="print-button" onclick="window.print()">🖨️ Imprimir Listado</button>
+
+</body>
+</html>

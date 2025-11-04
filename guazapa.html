@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centros Educativos de Guazapa</title>
+     <style>
+        /* --- ESTILOS VISUALES PARA PANTALLA --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #e9ecef;
+            color: #343a40;
+        }
+        h1 {
+            color: #1e88e5;
+            text-align: center;
+            border-bottom: 4px solid #1e88e5;
+            padding-bottom: 12px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #d84315;
+            border-bottom: 2px solid #d84315;
+            margin-top: 40px;
+            padding-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #ffffff;
+        }
+        th, td {
+            border: 1px solid #dee2e6;
+            padding: 10px; /* Reducido un poco para impresión */
+            text-align: left;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        tr:hover {
+            background-color: #e9ecef;
+        }
+        .data-n-d {
+            color: #888;
+            font-style: italic;
+        }
+        
+        /* Estilo para el botón de Imprimir */
+        #print-button {
+            display: block;
+            margin: 20px auto;
+            background-color: #28a745; /* Verde */
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+        #print-button:hover {
+            background-color: #1e7e34;
+        }
+
+        /* --- ESTILOS ESPECÍFICOS PARA IMPRESIÓN (CSS Media Query) --- */
+        @media print {
+            /* Oculta el botón de imprimir cuando se imprime */
+            #print-button {
+                display: none;
+            }
+            /* Quita sombras y colores de fondo para ahorrar tinta */
+            body {
+                background-color: white !important;
+                margin: 0;
+            }
+            table {
+                box-shadow: none;
+            }
+            th {
+                background-color: #ccc !important; /* Gris simple para las cabeceras */
+                color: black !important;
+                -webkit-print-color-adjust: exact; /* Fuerza la impresión de colores si es necesario */
+                print-color-adjust: exact;
+            }
+            tr:nth-child(even) {
+                background-color: #eee !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🏫 Clasificación de Instituciones Educativas (Parvularia y Básica)</h1>
+    <h2>I. Escuelas de Educación Parvularia (EE.PP.)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+                <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>C.E. PARV. PROF. MA. EMMA CASTRO DE CHIQUILLO</td>
+                <td>11381</td>
+                <td class="data-n-d">N/A</td>
+                <td>7098 7391</td>
+                <td>2355 8453</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>II. Centros y Complejos Educativos (C.E./C.E.D.)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+                <th>Director(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>CENTRO ESCOLAR SANTA BÁRBARA</td>
+                <td>11382</td>
+                <td class="data-n-d">N/A</td>
+                <td>6982 7350</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>C.E. SAN CRISTÓBAL DE RAMOS, GUAZAPA</td>
+                <td>11383</td>
+                <td class="data-n-d">N/A</td>
+                <td>7860 3485</td>
+                <td class="data-n-d">N/A</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN ZACAMIL</td>
+                <td>11384</td>
+                <td>1. Asisido Marroquin Erazo (FD)</td>
+                <td>7820 6706</td>
+                <td><span class="data-n-d">N/A</span></td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN SAN JERÓNIMO</td>
+                <td>11385</td>
+                <td>1. Noé de Jesús Arábala Borja (E)</td>
+                <td>7747 7781</td>
+                <td>2513 6812</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR SALVADOR SALAZAR ARRUÉ</td>
+                <td>11386</td>
+                <td>1. José David Quintanilla Constanza (E)</td>
+                <td>6031 0574</td>
+                <td>2355 6487</td>
+            </tr>
+            <tr>
+                <td>C.E.D. DOCTOR OSVALDO GALINDO</td>
+                <td>11388</td>
+                <td>1. José Aníbal Arevalo Grande (FD)</td>
+                <td>7794 6471</td>
+                <td><span class="data-n-d">N/A</span></td>
+            </tr>
+            <tr>
+                <td>C.E. COMUNIDAD ELENO CASTRO</td>
+                <td>60212</td>
+                <td class="data-n-d">N/A</td>
+                <td>7044 0772</td>
+                <span class="data-n-d">N/A</span>
+            </tr>
+            <tr>
+                <td>C.E. CAS LOT LA ESPERANZA, CANTÓN CALLE NUEVA</td>
+                <td>70020</td>
+                <td>1. Sandra Yanette Rodriguez (FD)</td>
+                <td>7973 7727</td>
+                <span class="data-n-d">N/A</span>
+            </tr>
+            <tr>
+                <td>C.E. CAS LOS ARANOS, CANTÓN NANCE VERDE</td>
+                <td>70021</td>
+                <td class="data-n-d">N/A</td>
+                <td>7845 1550</td>
+                <td>7319 9361</td>
+            </tr>
+            <tr>
+                <td>C.E. CASERÍO AGUA FRÍA CANTÓN ZACAMIL</td>
+                <td>70022</td>
+                <td class="data-n-d">N/A</td>
+                <td>7388 6274</td>
+                <span class="data-n-d">N/A</span>
+            </tr>
+            <tr>
+                <td>C.E. CASERÍO SANTA ISABEL, CANTÓN SAN LUCAS</td>
+                <td>70023</td>
+                <td class="data-n-d">N/A</td>
+                <td>7368 7106</td>
+                <td>2104 2057</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CASERÍO SANTO DOMINGO</td>
+                <td>70024</td>
+                <td>Lopez (FD)</td>
+                <td>6030 1072</td>
+                <td>2553 0130</td>
+            </tr>
+            <tr>
+                <td>C.E. CAS SANTA BARBARITA, CANTÓN SANTA BÁRBARA</td>
+                <td>70099</td>
+                <td class="data-n-d">N/A</td>
+                <td>7794 5671</td>
+                <span class="data-n-d">N/A</span>
+            </tr>
+            <tr>
+                <td>C.E. CAS MARTIRES JESUÍTAS CANTÓN SAN LUCAS</td>
+                <td>86327</td>
+                <td class="data-n-d">N/A</td>
+                <td>7398 3956</td>
+                <span class="data-n-d">N/A</span>
+            </tr>
+            <tr>
+                <td>C.E. CAS EL ROSARIO CANTÓN SAN JERÓNIMO</td>
+                <td>86386</td>
+                <td class="data-n-d">N/A</td>
+                <td>7746 0579</td>
+                <span class="data-n-d">N/A</span>
+            </tr>
+            <tr>
+                <td>C.E. SECTOR LA BOMBA CANTÓN ZACAMIL</td>
+                <td>86387</td>
+                <td>1. Melby Roxana Morales Aguirre (FD)</td>
+                <td>7688 5114</td>
+                <td>2542 7546</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CRISTIANO NUEVA VIDA Y ESPERANZA (Privado)</td>
+                <td>20347</td>
+                <td class="data-n-d">N/A</td>
+                <td>7855 6607</td>
+                <span class="data-n-d">N/A</span>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO DELFINA DE DÍAZ</td>
+                <td>11380</td>
+                <td>Manuel de Jesús Marroquín Chiquillo</td>
+                <td>7939 9846</td>
+                <td>2354 9982</td>
+            </tr>
+        </tbody>
+    </table>
+        <button id="print-button" onclick="window.print()">🖨️ Imprimir Listado</button>
+
+</body>
+</html>

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centros Educativos de Mejicanos</title>
+   <style>
+        /* --- ESTILOS VISUALES PARA PANTALLA --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #e9ecef;
+            color: #343a40;
+        }
+        h1 {
+            color: #1e88e5;
+            text-align: center;
+            border-bottom: 4px solid #1e88e5;
+            padding-bottom: 12px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #d84315;
+            border-bottom: 2px solid #d84315;
+            margin-top: 40px;
+            padding-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #ffffff;
+        }
+        th, td {
+            border: 1px solid #dee2e6;
+            padding: 10px; /* Reducido un poco para impresión */
+            text-align: left;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        tr:hover {
+            background-color: #e9ecef;
+        }
+        .data-n-d {
+            color: #888;
+            font-style: italic;
+        }
+        
+        /* Estilo para el botón de Imprimir */
+        #print-button {
+            display: block;
+            margin: 20px auto;
+            background-color: #28a745; /* Verde */
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+        #print-button:hover {
+            background-color: #1e7e34;
+        }
+
+        /* --- ESTILOS ESPECÍFICOS PARA IMPRESIÓN (CSS Media Query) --- */
+        @media print {
+            /* Oculta el botón de imprimir cuando se imprime */
+            #print-button {
+                display: none;
+            }
+            /* Quita sombras y colores de fondo para ahorrar tinta */
+            body {
+                background-color: white !important;
+                margin: 0;
+            }
+            table {
+                box-shadow: none;
+            }
+            th {
+                background-color: #ccc !important; /* Gris simple para las cabeceras */
+                color: black !important;
+                -webkit-print-color-adjust: exact; /* Fuerza la impresión de colores si es necesario */
+                print-color-adjust: exact;
+            }
+            tr:nth-child(even) {
+                background-color: #eee !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🏫 Clasificación de Instituciones Educativas (Parvularia y Básica)</h1>
+    <h2>I. Instituciones de Educación Parvularia (Esc. Parvularia / E.E. Especial)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+              <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Esc. Parvularia Com. Jardín Colarón</td>
+                <td>11413</td>
+                <td>Claudia Jeannette Carranza Machado</td>
+                <td>7699-7688</td>
+                <td>2282-3851</td>
+            </tr>
+            <tr>
+                <td>Esc. de Educación Especial de Mejicanos</td>
+                <td>11435</td>
+                <td>Marta Alicia Soriano Melgar</td>
+                <td>7458-0204</td>
+                <td>2332-2632</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>II. Centros Escolares (C.E.) y Escuelas de Educación Básica (E.E.)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+               <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Centro Escolar República de Francia</td>
+                <td>11414</td>
+                <td>Roberto Josué Cruz Rogel</td>
+                <td>6190-5766</td>
+                <td>2102-3478</td>
+            </tr>
+            <tr>
+                <td>Centro Escolar César Guzmán</td>
+                <td>11456</td>
+                <td class="data-n-d">N/D</td>
+                <td>7931-6985</td>
+                <td class="data-n-d">N/D</td>
+            </tr>
+            <tr>
+                <td>Inst. Nac. Alberto Masferrer</td>
+                <td>11420</td>
+                <td>Mercedes Eugenia Aguilar Funes</td>
+                <td>7841-1882</td>
+                <td>2272-5025</td>
+            </tr>
+            <tr>
+                <td>Centro Escolar del Uruguay</td>
+                <td>11422</td>
+                <td>Ana Silvia López Carrillo</td>
+                <td>7622-9518</td>
+                <td class="data-n-d">N/D</td>
+            </tr>
+            <tr>
+                <td>C.E.I.N.P. del Uruguay</td>
+                <td>11422</td>
+                <td>[Suplente]</td>
+                <td class="data-n-d">N/D</td>
+                <td class="data-n-d">N/D</td>
+            </tr>
+            <tr>
+                <td>Centro Escolar del Paraguay</td>
+                <td>11423</td>
+                <td>Noé Esteban Mercado Carrillo</td>
+                <td>7096-5631</td>
+                <td>2272-7580</td>
+            </tr>
+            <tr>
+                <td>C.E.I.N.P. del Perú</td>
+                <td>11676</td>
+                <td>Edigardo Martín Méndez Osorio</td>
+                <td class="data-n-d">N/D</td>
+                <td class="data-n-d">N/D</td>
+            </tr>
+            <tr>
+                <td>C.E.I.N.P. del Perú</td>
+                <td>11676</td>
+                <td>Rocío del Carmen Orellana Gutiérrez</td>
+                <td class="data-n-d">N/D</td>
+                <td class="data-n-d">N/D</td>
+            </tr>
+            <tr>
+                <td>E.E.P.E.P. Rafael Adela Palma de Figueroa</td>
+                <td>11425</td>
+                <td class="data-n-d">N/D</td>
+                <td>7628-9654</td>
+                <td>2282-2628</td>
+            </tr>
+            <tr>
+                <td>Centro Escolar Colonia San Ramón</td>
+                <td>11428</td>
+                <td>Andrade</td>
+                <td>12 (7172)-1177</td>
+                <td>2274-2792</td>
+            </tr>
+            <tr>
+                <td>C.E.I.P. Amapola Artiga de Villalta</td>
+                <td>11429</td>
+                <td>Claudia Nathaly Bonilla Rodríguez</td>
+                <td>7097-9763</td>
+                <td>2216-0026</td>
+            </tr>
+            <tr>
+                <td>Centro Escolar Barrio Las Delicias</td>
+                <td>11454</td>
+                <td>María Cuerda Duran Gómez</td>
+                <td>7572-2548</td>
+                <td>2282-6687</td>
+            </tr>
+            <tr>
+                <td>E.E.E. del Centro de Cap. Lab. El Progreso</td>
+                <td>11553</td>
+                <td>José Santiago López Hernández</td>
+                <td class="data-n-d">N/D</td>
+                <td class="data-n-d">N/D</td>
+            </tr>
+            <tr>
+                <td>C.E.E. Centro de Cap. Lab. El Progreso</td>
+                <td>11553</td>
+                <td>José Antonio Méndez Quintanilla</td>
+                <td>7521-3428</td>
+                <td>2282-4484</td>
+            </tr>
+            <tr>
+                <td>C.E.I.P. Amalia Vda. de Menéndez</td>
+                <td>11438</td>
+                <td>Sandra Jeannette Pérez Cuéllar</td>
+                <td>7034-2292</td>
+                <td>2204-0415</td>
+            </tr>
+            <tr>
+                <td>Centro Escolar 22 de Junio</td>
+                <td>11457</td>
+                <td class="data-n-d">N/D</td>
+                <td>6181-3628</td>
+                <td>2101-7979</td>
+            </tr>
+            <tr>
+                <td>Complejo Educativo Japón</td>
+                <td>11459</td>
+                <td>Jennifer Lindsay Mendoza Ramos</td>
+                <td>7747-8784</td>
+                <td>2282-0101</td>
+            </tr>
+            <tr>
+                <td>Complejo Educativo Japón</td>
+                <td>11459</td>
+                <td>Walter Alfonso López Figueroa</td>
+                <td class="data-n-d">N/D</td>
+                <td class="data-n-d">N/D</td>
+            </tr>
+            <tr>
+                <td>Centro Escolar Colonia San Simón</td>
+                <td>11439</td>
+                <td>Sara Ivette Pacheco Ortiz (Referente)</td>
+                <td>7718-7919</td>
+                <td>2282-7450</td>
+            </tr>
+            <tr>
+                <td>Complejo Educativo República Dominicana</td>
+                <td>11463</td>
+                <td>Nimrod Siloe Oliva Morales</td>
+                <td>7111-8983</td>
+                <td class="data-n-d">N/D</td>
+            </tr>
+            <tr>
+                <td>Complejo Educativo República Dominicana</td>
+                <td>11463</td>
+                <td>San Salvador Carlos Mauricio Chávez</td>
+                <td>7111-8983</td>
+                <td>2306-3453</td>
+            </tr>
+            <tr>
+                <td>Centro Escolar Católico Marista</td>
+                <td>18000</td>
+                <td>I. Walter</td>
+                <td>7638-8845</td>
+                <td>2272-1820</td>
+            </tr>
+            <tr>
+                <td>Centro Escolar Católico Jesús Obrero</td>
+                <td>18001</td>
+                <td>Juan René Nullas Ramos</td>
+                <td>7638-9923</td>
+                <td>2306-4556</td>
+            </tr>
+            <tr>
+                <td>Centro Escolar Católico San Agustín</td>
+                <td>18048</td>
+                <td class="data-n-d">N/D</td>
+                <td>7774-9572</td>
+                <td>2282-1417</td>
+            </tr>
+            <tr>
+                <td>Centro Escolar Católico Tepeta</td>
+                <td>18148</td>
+                <td class="data-n-d">N/D</td>
+                <td>7733-7789</td>
+                <td>2306-0476</td>
+            </tr>
+            <tr>
+                <td>Centro Escolar Profe. Salomón Montero</td>
+                <td>20353</td>
+                <td class="data-n-d">N/D</td>
+                <td>7455-5852</td>
+                <td>2204-1085</td>
+            </tr>
+        </tbody>
+    </table>
+ <button id="print-button" onclick="window.print()">🖨️ Imprimir Listado</button>
+
+</body>
+</html>

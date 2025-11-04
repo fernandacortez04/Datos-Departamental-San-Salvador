@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centros Educativos de San Marcos</title>
+    <style>
+        /* --- ESTILOS VISUALES PARA PANTALLA --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #e9ecef;
+            color: #343a40;
+        }
+        h1 {
+            color: #1e88e5;
+            text-align: center;
+            border-bottom: 4px solid #1e88e5;
+            padding-bottom: 12px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #d84315;
+            border-bottom: 2px solid #d84315;
+            margin-top: 40px;
+            padding-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #ffffff;
+        }
+        th, td {
+            border: 1px solid #dee2e6;
+            padding: 10px; /* Reducido un poco para impresión */
+            text-align: left;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        tr:hover {
+            background-color: #e9ecef;
+        }
+        .data-n-d {
+            color: #888;
+            font-style: italic;
+        }
+        
+        /* Estilo para el botón de Imprimir */
+        #print-button {
+            display: block;
+            margin: 20px auto;
+            background-color: #28a745; /* Verde */
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+        #print-button:hover {
+            background-color: #1e7e34;
+        }
+
+        /* --- ESTILOS ESPECÍFICOS PARA IMPRESIÓN (CSS Media Query) --- */
+        @media print {
+            /* Oculta el botón de imprimir cuando se imprime */
+            #print-button {
+                display: none;
+            }
+            /* Quita sombras y colores de fondo para ahorrar tinta */
+            body {
+                background-color: white !important;
+                margin: 0;
+            }
+            table {
+                box-shadow: none;
+            }
+            th {
+                background-color: #ccc !important; /* Gris simple para las cabeceras */
+                color: black !important;
+                -webkit-print-color-adjust: exact; /* Fuerza la impresión de colores si es necesario */
+                print-color-adjust: exact;
+            }
+            tr:nth-child(even) {
+                background-color: #eee !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+     <h1>🏫 Clasificación de Instituciones Educativas (Parvularia y Básica)</h1>
+
+    <h2>I. Instituciones de Educación Parvularia</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+                <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>E.E P PARVULARIA SAN MARCOS</td>
+                <td>11496</td>
+                <td class="data-n-d">N/A</td>
+                <td>7860 5313</td>
+                <td>7904 1969</td>
+            </tr>
+            <tr>
+                <td>COLEGIO BILINGÜE DE PARVULOS GUANAQUITOS</td>
+                <td>20436</td>
+                <td class="data-n-d">N/A</td>
+                <td>7046 2470</td>
+                <td>2242 7323</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <h2>II. Centros Escolares (C.E.), Complejos Educativos (C.D.)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre de la Institución</th>
+                <th>Núm. de Infraestructura</th>
+             <th>Maestro(a)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono Fijo</th>
+            </tr>
+        </thead>
+        <tbody>
+         
+            <tr>
+                <td>CENTRO ESCOLAR CANTON LOS ANDES</td>
+                <td>11479</td>
+                <td class="data-n-d">N/A</td>
+                <td>7773 3834</td>
+                <td>2502 8552</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTON GUADALUPE</td>
+                <td>11481</td>
+                <td>Rosa Iris Palacios de Ima</td>
+                <td>7172 2717</td>
+                <td>2555 9393</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO COLONIA EL MILAGRO</td>
+                <td>11482</td>
+                <td>Cesar Mauricio Valencia caravantes</td>
+                <td>7808 4123</td>
+                <td>2523 5233</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR DOCTOR EUGENIO CORDON CZA</td>
+                <td>11483</td>
+                <td>Edvin Eduardo Palacios Menjivar</td>
+                <td>7170 4779</td>
+                <td>2233 0061</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR CANTÓN CASA DE PIEDRA</td>
+                <td>11485</td>
+                <td class="data-n-d">N/A</td>
+                <td>6207 5846</td>
+                <td>2233 0130</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO COLONIA SAN ANTONIO</td>
+                <td>11486</td>
+                <td>Jose Virgilio Fuentes</td>
+                <td>7228 9608</td>
+                <td>2213 0271</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR PROFESOR JUSTO GONZÁLEZ</td>
+                <td>11488</td>
+                <td>Rosana esmeralda sanchez / Julio Heriberto Garcia</td>
+                <td>7401 1122</td>
+                <td>2564 6540</td>
+            </tr>
+            <tr>
+                <td>COED COMUNIDAD 10 DE OCTUBRE</td>
+                <td>11489</td>
+                <td>claudia rosa vasquez</td>
+                <td>7108 5381</td>
+                <td>2220 2469</td>
+            </tr>
+         
+            <tr>
+                <td>COED IGNACIO PACHECO CASO</td>
+                <td>11492</td>
+                <td>Ronald Steve Beltran Cortez / Raul de Jesus Benitez</td>
+                <td>7305 6117</td>
+                <td>2252 1010</td>
+            </tr>
+            <tr>
+                <td>CE DOMINGO FAUSTINO SARMIENTO</td>
+                <td>11493</td>
+                <td>Ingrid Elizabeth Borjas de Alvarez</td>
+                <td>6993 1121</td>
+                <td>2220 0432</td>
+            </tr>
+            <tr>
+                <td>CENTRO ESCOLAR SAN MARCOS</td>
+                <td>11494</td>
+                <td class="data-n-d">N/A</td>
+                <td>7658 8667</td>
+                <td>2220 4992</td>
+            </tr>
+            <tr>
+                <td>COED CATÓLICO SRA DEL ROSARIO</td>
+                <td>88043</td>
+                <td class="data-n-d">N/A</td>
+                <td>7380 4113</td>
+                <td>2220 6927</td>
+            </tr>
+            <tr>
+                <td>COED CATÓLICO PADRE MARIO ZANCONATO</td>
+                <td>88044</td>
+                <td class="data-n-d">N/A</td>
+                <td>7132 1021</td>
+                <td>2213 0427</td>
+            </tr>
+            <tr>
+                <td>COMPLEJO EDUCATIVO CATÓLICO SAN ANTONIO</td>
+                <td>88045</td>
+                <td class="data-n-d">N/A</td>
+                <td>7617 9173</td>
+                <td>2280 8526</td>
+            </tr>
+            <tr>
+                <td>E.E ESPECIAL CAT. PADRE VITO GUARATO</td>
+                <td>88138</td>
+                <td class="data-n-d">N/A</td>
+                <td>7099 7202</td>
+                <td>2280 8292</td>
+            </tr>
+            <tr>
+                <td>COLEGIO SANTA TERESA DE JESUS</td>
+                <td>20429</td>
+                <td class="data-n-d">N/A</td>
+                <td>7967 3075</td>
+                <td>2220 0519</td>
+            </tr>
+            <tr>
+                <td>LICEO CRISTIANO SAULO DE TARSO</td>
+                <td>20432</td>
+                <td class="data-n-d">N/A</td>
+                <td>7852 6965</td>
+                <td>2220 1280</td>
+            </tr>
+            <tr>
+                <td>COLEGIO JOSE CECILIO DEL VALLE</td>
+                <td>20434</td>
+                <td class="data-n-d">N/A</td>
+                <td>6002 1951</td>
+                <td>2279 7826</td>
+            </tr>
+            <tr>
+                <td>LICEO POLITECNICO EL SALVADOR</td>
+                <td>20442</td>
+                <td class="data-n-d">N/A</td>
+                <td>6116 8373</td>
+                <td>2252 1149</td>
+            </tr>
+            <tr>
+                <td>COLEGIO EL ALFARERO</td>
+                <td>21464</td>
+                <td class="data-n-d">N/A</td>
+                <td>7099 7990</td>
+                <td>2220 3700</td>
+            </tr>
+            <tr>
+                <td>COLEGIO CRISTIANO REY DE GLORIA</td>
+                <td>21504</td>
+                <td class="data-n-d">N/A</td>
+                <td>7601 7854</td>
+                <td>2213 7884</td>
+            </tr>
+        </tbody>
+    </table>
+ <button id="print-button" onclick="window.print()">🖨️ Imprimir Listado</button>
+
+</body>
+</html>

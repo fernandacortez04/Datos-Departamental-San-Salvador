@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error en la Publicación - MINED</title>
+    <link rel="stylesheet" href="index.css"> 
+    <style>
+        
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: #f4f4f9;
+            text-align: center;
+            padding-top: 50px;
+        }
+        .error-container {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 40px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            border-top: 5px solid #F44336; /* Rojo de error */
+        }
+        .error-container h1 {
+            color: #F44336;
+            margin-bottom: 20px;
+            font-size: 2.2em;
+        }
+        .error-container p {
+            color: #555;
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+        #error-detail {
+            background-color: #ffebee;
+            color: #c62828;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 15px;
+            font-size: 0.9em;
+            font-weight: 600;
+        }
+        .btn-back {
+            display: inline-block;
+            background-color: #5e35b1; /* Púrpura institucional */
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+        .btn-back:hover {
+            background-color: #4e2b95;
+        }
+    </style>
+</head>
+<body>
+    <div class="error-container">
+        <h1>❌ Error de Publicación</h1>
+        <p>Hubo un problema al intentar guardar su convocatoria o actividad.</p>
+        <p>Por favor, revise que todos los campos estén completos e inténtelo de nuevo.</p>
+        <div id="error-detail">Detalle del error (si disponible)</div>
+        <a href="convocatorias.php" class="btn-back">Volver al Formulario</a>
+    </div>
+
+    <script>
+        
+        function getUrlParameter(name) {
+            name = name.replace(/[\[]/, '\\[').replace(/[\]]/, '\\]');
+            var regex = new RegExp('[\\?&]' + name + '=([^&#]*)');
+            var results = regex.exec(location.search);
+            return results === null ? '' : decodeURIComponent(results[1].replace(/\+/g, ' '));
+        };
+
+        const errorMsg = getUrlParameter('msg');
+        const detailElement = document.getElementById('error-detail');
+        let detailText = "No se pudo determinar la causa específica.";
+
+
+        switch (errorMsg) {
+            case 'metodo_invalido':
+                detailText = "Error de sistema: Se intentó acceder a la página directamente o con un método incorrecto.";
+                break;
+            case 'campos_incompletos':
+                detailText = "Error de formulario: Uno o más campos obligatorios quedaron vacíos.";
+                break;
+            case 'error_db':
+                detailText = "Error de base de datos: El servidor falló al intentar guardar los datos (posiblemente un problema de conexión o tabla).";
+                break;
+            case 'error_centro_db':
+                detailText = "Error de base de datos: Falló la búsqueda o creación del Centro Educativo.";
+                break;
+        }
+
+        detailElement.innerText = detailText;
+    </script>
+</body>
+</html>
